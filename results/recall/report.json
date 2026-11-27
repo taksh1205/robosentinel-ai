@@ -1,0 +1,74 @@
+{
+  "scope": "Synthetic shape classification only; supervised models see labeled anomaly shapes during training. Not zero-shot or real-world validation.",
+  "seeds": {
+    "train": 301,
+    "reference": 302,
+    "calibration": 303,
+    "test": 304
+  },
+  "counts": {
+    "train": 640,
+    "reference_normal": 160,
+    "calibration_normal": 200,
+    "test": 400
+  },
+  "methods": {
+    "nearest_normal": {
+      "average_precision": 0.9440518988201182,
+      "roc_auc": 0.935375,
+      "operating_points": {
+        "0.05": {
+          "normal_review_rate": 0.03,
+          "anomaly_recall": 0.665
+        },
+        "0.1": {
+          "normal_review_rate": 0.11,
+          "anomaly_recall": 0.8
+        },
+        "0.2": {
+          "normal_review_rate": 0.225,
+          "anomaly_recall": 0.915
+        }
+      },
+      "inference_seconds": 0.07867476100000204
+    },
+    "original_supervised_head": {
+      "average_precision": 0.9432936219526903,
+      "roc_auc": 0.940975,
+      "operating_points": {
+        "0.05": {
+          "normal_review_rate": 0.035,
+          "anomaly_recall": 0.66
+        },
+        "0.1": {
+          "normal_review_rate": 0.105,
+          "anomaly_recall": 0.81
+        },
+        "0.2": {
+          "normal_review_rate": 0.205,
+          "anomaly_recall": 0.9
+        }
+      },
+      "inference_seconds": 0.0849694040000486
+    },
+    "translation_invariant_supervised": {
+      "average_precision": 1.0,
+      "roc_auc": 1.0,
+      "operating_points": {
+        "0.05": {
+          "normal_review_rate": 0.04,
+          "anomaly_recall": 1.0
+        },
+        "0.1": {
+          "normal_review_rate": 0.105,
+          "anomaly_recall": 1.0
+        },
+        "0.2": {
+          "normal_review_rate": 0.29,
+          "anomaly_recall": 1.0
+        }
+      },
+      "inference_seconds": 0.08895874200015896
+    }
+  }
+}

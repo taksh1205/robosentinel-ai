@@ -1,0 +1,98 @@
+[
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-0",
+    "object_id": "o00",
+    "category": "pedestrian",
+    "x": 0.52,
+    "y": 0.53,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "intersection",
+    "hazard": true
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-0",
+    "object_id": "o01",
+    "category": "tree",
+    "x": 0.93,
+    "y": 0.2,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "intersection",
+    "hazard": false
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-0",
+    "object_id": "o02",
+    "category": "curb",
+    "x": 0.46,
+    "y": 0.6,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "sidewalk",
+    "hazard": true
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-0",
+    "object_id": "o03",
+    "category": "sign",
+    "x": 0.82,
+    "y": 0.89,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "sidewalk",
+    "hazard": false
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-1",
+    "object_id": "o04",
+    "category": "scooter",
+    "x": 0.62,
+    "y": 0.55,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "intersection",
+    "hazard": true
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-1",
+    "object_id": "o05",
+    "category": "tree",
+    "x": 0.85,
+    "y": 0.85,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "sidewalk",
+    "hazard": false
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-1",
+    "object_id": "o06",
+    "category": "pedestrian",
+    "x": 0.61,
+    "y": 0.62,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "sidewalk",
+    "hazard": false
+  },
+  {
+    "video_id": "synthetic-training-video",
+    "frame_id": "frame-1",
+    "object_id": "o07",
+    "category": "curb",
+    "x": 0.75,
+    "y": 0.64,
+    "robot_x": 0.5,
+    "robot_y": 0.5,
+    "context": "intersection",
+    "hazard": false
+  }
+]

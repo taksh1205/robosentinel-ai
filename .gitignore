@@ -1,0 +1,44 @@
+# Python & local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+
+# Research media, weights, private source data and derived artifacts
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.gguf
+*.xlsx
+*.xls
+raw_data/
+extracted_frames/
+outputs/
+models/
+checkpoints/
+*.db
+*.sqlite
+
+# Tooling
+.DS_Store
+
+# Local review bundles (may contain private reference frames)
+*.npz
+
+# One generated, source-audited dashboard screenshot
+!docs/images/workbench.png

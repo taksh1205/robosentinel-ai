@@ -1,0 +1,31 @@
+{
+  "scope": "Generated shapes only; no real robot performance claims",
+  "seeds": {
+    "train": 1,
+    "reference": 101,
+    "calibration": 102,
+    "test": 103
+  },
+  "reference_count": 80,
+  "calibration_count": 80,
+  "test_count": 160,
+  "alpha": 0.05,
+  "methods": {
+    "pixels": {
+      "average_precision": 0.5328510238881509,
+      "roc_auc": 0.504375,
+      "normal_review_rate": 0.05,
+      "anomaly_review_rate": 0.0875,
+      "seconds": 0.022073761999990893,
+      "dimensions": 768
+    },
+    "cnn": {
+      "average_precision": 0.653399193231411,
+      "roc_auc": 0.62390625,
+      "normal_review_rate": 0.05,
+      "anomaly_review_rate": 0.125,
+      "seconds": 0.02293783400000393,
+      "dimensions": 32
+    }
+  }
+}

@@ -1,0 +1,1 @@
+57 tests passed; 4 subtests passed. 32 Python scripts compiled. Source-only audit passed. Same-split recall benchmark executed separately. Unified demo reached representation benchmark before execution time limit; recall benchmark and workbench executed separately. Actual pretrained inference and real-world evaluation not executed.

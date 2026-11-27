@@ -1,0 +1,1485 @@
+{
+  "scope": "Research review only",
+  "queue": [
+    {
+      "frame": 12,
+      "seconds": 1.2,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 12,
+          "score": 0.5486185550689697,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 12,
+          "track_id": 6,
+          "displacement": 0.11822457773766841
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 33,
+      "seconds": 3.3,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 33,
+          "score": 0.6380869150161743,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 33,
+          "track_id": 12,
+          "displacement": 0.1328125
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 38,
+      "seconds": 3.8,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 38,
+          "score": 0.6021499037742615,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 38,
+          "track_id": 14,
+          "displacement": 0.09110862335695782
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 60,
+      "seconds": 6.0,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 60,
+          "score": 0.5755701661109924,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 60,
+          "track_id": 23,
+          "displacement": 0.09504316453590968
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 64,
+      "seconds": 6.4,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 64,
+          "score": 0.6645659804344177,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 64,
+          "track_id": 23,
+          "displacement": 0.06298638865858242
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 64,
+          "track_id": 27,
+          "displacement": 0.0703125
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 67,
+      "seconds": 6.7,
+      "priority": 2,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 67,
+          "score": 0.5841872692108154,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 67,
+          "track_id": 26,
+          "displacement": 0.11744762795603834
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 3,
+      "seconds": 0.3,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 3,
+          "score": 0.4119008183479309,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 3,
+          "track_id": 1,
+          "displacement": 0.1137517170200081
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 4,
+      "seconds": 0.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 4,
+          "score": 0.19362379610538483,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 4,
+          "track_id": 2,
+          "displacement": 0.1171875
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 5,
+      "seconds": 0.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 5,
+          "score": 0.1826745569705963,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 5,
+          "track_id": 2,
+          "displacement": 0.1171875
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 6,
+      "seconds": 0.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 6,
+          "score": 0.30633100867271423,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 6,
+          "track_id": 3,
+          "displacement": 0.13304208098380002
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 7,
+      "seconds": 0.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 7,
+          "score": 0.2206382155418396,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 7,
+          "track_id": 3,
+          "displacement": 0.05002440810494413
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 9,
+      "seconds": 0.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 9,
+          "score": 0.19644799828529358,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 9,
+          "track_id": 4,
+          "displacement": 0.06442352540027595
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 10,
+      "seconds": 1.0,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 10,
+          "score": 0.33186864852905273,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 10,
+          "track_id": 5,
+          "displacement": 0.07967217989988726
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 11,
+      "seconds": 1.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 11,
+          "score": 0.6458451151847839,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 13,
+      "seconds": 1.3,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 13,
+          "score": 0.4332033097743988,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 13,
+          "track_id": 6,
+          "displacement": 0.12203515118604147
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 14,
+      "seconds": 1.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 14,
+          "score": 0.18052825331687927,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 14,
+          "track_id": 6,
+          "displacement": 0.04941058844013093
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 15,
+      "seconds": 1.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 15,
+          "score": 0.3704829812049866,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 15,
+          "track_id": 6,
+          "displacement": 0.0859375
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 16,
+      "seconds": 1.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 16,
+          "score": 0.128178209066391,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 16,
+          "track_id": 6,
+          "displacement": 0.13372845912987258
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 18,
+      "seconds": 1.8,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 18,
+          "score": 0.11287516355514526,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 18,
+          "track_id": 8,
+          "displacement": 0.11822457773766841
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 19,
+      "seconds": 1.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 19,
+          "score": 0.28747251629829407,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 19,
+          "track_id": 8,
+          "displacement": 0.1288470508005519
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 21,
+      "seconds": 2.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 21,
+          "score": 0.415124773979187,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 21,
+          "track_id": 8,
+          "displacement": 0.13372845912987258
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 23,
+      "seconds": 2.3,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 23,
+          "score": 0.46810221672058105,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 23,
+          "track_id": 8,
+          "displacement": 0.1364394468482264
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 23,
+          "track_id": 11,
+          "displacement": 0.10186253758129139
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 24,
+      "seconds": 2.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 24,
+          "score": 0.16205626726150513,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 24,
+          "track_id": 8,
+          "displacement": 0.10186253758129139
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 25,
+      "seconds": 2.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 25,
+          "score": 0.38160866498947144,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 25,
+          "track_id": 8,
+          "displacement": 0.11185797705684651
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 26,
+      "seconds": 2.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 26,
+          "score": 0.3096270263195038,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 26,
+          "track_id": 8,
+          "displacement": 0.034938562148434216
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 27,
+      "seconds": 2.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 27,
+          "score": 0.27211520075798035,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 27,
+          "track_id": 8,
+          "displacement": 0.04419417382415922
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 28,
+      "seconds": 2.8,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 28,
+          "score": 0.21941684186458588,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 28,
+          "track_id": 8,
+          "displacement": 0.10481568644530265
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 30,
+      "seconds": 3.0,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 30,
+          "score": 0.23922209441661835,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 30,
+          "track_id": 12,
+          "displacement": 0.07967217989988726
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 31,
+      "seconds": 3.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 31,
+          "score": 0.3398429751396179,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 31,
+          "track_id": 12,
+          "displacement": 0.11185797705684651
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 32,
+      "seconds": 3.2,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 32,
+          "score": 0.2551446855068207,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 32,
+          "track_id": 12,
+          "displacement": 0.14363106492851746
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 34,
+      "seconds": 3.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 34,
+          "score": 0.2188531458377838,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 34,
+          "track_id": 12,
+          "displacement": 0.052407843222651324
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 35,
+      "seconds": 3.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 35,
+          "score": 0.5430064797401428,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 36,
+      "seconds": 3.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 36,
+          "score": 0.5009515881538391,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 36,
+          "track_id": 14,
+          "displacement": 0.07202769107260068
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 37,
+      "seconds": 3.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 37,
+          "score": 0.300345242023468,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 37,
+          "track_id": 14,
+          "displacement": 0.0546875
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 39,
+      "seconds": 3.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 39,
+          "score": 0.3802659213542938,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 39,
+          "track_id": 14,
+          "displacement": 0.11267347735824966
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 40,
+      "seconds": 4.0,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 40,
+          "score": 0.4232444167137146,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 40,
+          "track_id": 14,
+          "displacement": 0.09407495764681481
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 41,
+      "seconds": 4.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 41,
+          "score": 0.47816339135169983,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 41,
+          "track_id": 14,
+          "displacement": 0.1195082698498309
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 42,
+      "seconds": 4.2,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 42,
+          "score": 0.7772343158721924,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 44,
+      "seconds": 4.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 44,
+          "score": 0.20821183919906616,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 44,
+          "track_id": 18,
+          "displacement": 0.052407843222651324
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 45,
+      "seconds": 4.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 45,
+          "score": 0.23732711374759674,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 45,
+          "track_id": 18,
+          "displacement": 0.05002440810494413
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 46,
+      "seconds": 4.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 46,
+          "score": 0.23769241571426392,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 46,
+          "track_id": 19,
+          "displacement": 0.078125
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 47,
+      "seconds": 4.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 47,
+          "score": 0.45129480957984924,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 47,
+          "track_id": 19,
+          "displacement": 0.078125
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 48,
+      "seconds": 4.8,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 48,
+          "score": 0.14785103499889374,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 48,
+          "track_id": 19,
+          "displacement": 0.08414320011147662
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 49,
+      "seconds": 4.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 49,
+          "score": 0.18541181087493896,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 49,
+          "track_id": 19,
+          "displacement": 0.12597277731716483
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 50,
+      "seconds": 5.0,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 50,
+          "score": 0.16856344044208527,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 50,
+          "track_id": 19,
+          "displacement": 0.08156489460086368
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 51,
+      "seconds": 5.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 51,
+          "score": 0.47101637721061707,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 51,
+          "track_id": 19,
+          "displacement": 0.08734640537108554
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 53,
+      "seconds": 5.3,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 53,
+          "score": 0.19578340649604797,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 53,
+          "track_id": 22,
+          "displacement": 0.14823176532039278
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 56,
+      "seconds": 5.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 56,
+          "score": 0.03764497861266136,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 56,
+          "track_id": 23,
+          "displacement": 0.12228496751951975
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 57,
+      "seconds": 5.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 57,
+          "score": 0.5650562047958374,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 58,
+      "seconds": 5.8,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 58,
+          "score": 0.25835373997688293,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 58,
+          "track_id": 23,
+          "displacement": 0.14341843555223296
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 61,
+      "seconds": 6.1,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 61,
+          "score": 0.43019160628318787,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 61,
+          "track_id": 23,
+          "displacement": 0.12352647110032731
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 62,
+      "seconds": 6.2,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 62,
+          "score": 0.15484468638896942,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 62,
+          "track_id": 23,
+          "displacement": 0.1364394468482264
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 65,
+      "seconds": 6.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 65,
+          "score": 0.4212724268436432,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 65,
+          "track_id": 26,
+          "displacement": 0.08414320011147662
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 65,
+          "track_id": 23,
+          "displacement": 0.08629188294677548
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 66,
+      "seconds": 6.6,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 66,
+          "score": 0.06192760169506073,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 66,
+          "track_id": 26,
+          "displacement": 0.08838834764831845
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 68,
+      "seconds": 6.8,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 68,
+          "score": 0.3136307895183563,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 68,
+          "track_id": 26,
+          "displacement": 0.07733980419227864
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 69,
+      "seconds": 6.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 69,
+          "score": 0.4701968729496002,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 69,
+          "track_id": 28,
+          "displacement": 0.09789034442298178
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 70,
+      "seconds": 7.0,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 70,
+          "score": 0.3628704249858856,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 70,
+          "track_id": 28,
+          "displacement": 0.09789034442298178
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 74,
+      "seconds": 7.4,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 74,
+          "score": 0.3522300720214844,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 74,
+          "track_id": 30,
+          "displacement": 0.10275739404660864
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 75,
+      "seconds": 7.5,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 75,
+          "score": 0.24792589247226715,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 75,
+          "track_id": 30,
+          "displacement": 0.10510643786776336
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 77,
+      "seconds": 7.7,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 77,
+          "score": 0.1922149360179901,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 77,
+          "track_id": 30,
+          "displacement": 0.1328125
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 79,
+      "seconds": 7.9,
+      "priority": 1,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 79,
+          "score": 0.22054357826709747,
+          "threshold": 0.535248702764511
+        },
+        {
+          "kind": "image_plane_motion",
+          "frame": 79,
+          "track_id": 35,
+          "displacement": 0.028168369339562415
+        }
+      ],
+      "interpretation": "Review suggested; hazard status unknown"
+    },
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 0,
+          "score": 0.14731134474277496,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 1,
+      "seconds": 0.1,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 1,
+          "score": 0.45975035429000854,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 2,
+      "seconds": 0.2,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 2,
+          "score": 0.12688608467578888,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 8,
+      "seconds": 0.8,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 8,
+          "score": 0.28209182620048523,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 17,
+      "seconds": 1.7,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 17,
+          "score": 0.2557048797607422,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 20,
+      "seconds": 2.0,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 20,
+          "score": 0.4067995250225067,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 22,
+      "seconds": 2.2,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 22,
+          "score": 0.1363164633512497,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 29,
+      "seconds": 2.9,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 29,
+          "score": 0.101773202419281,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 43,
+      "seconds": 4.3,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 43,
+          "score": 0.32696226239204407,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 52,
+      "seconds": 5.2,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 52,
+          "score": 0.2898928225040436,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 54,
+      "seconds": 5.4,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 54,
+          "score": 0.1956557333469391,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 55,
+      "seconds": 5.5,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 55,
+          "score": 0.35292378067970276,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 59,
+      "seconds": 5.9,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 59,
+          "score": 0.36117908358573914,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 63,
+      "seconds": 6.3,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 63,
+          "score": 0.3928820490837097,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 71,
+      "seconds": 7.1,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 71,
+          "score": 0.23589682579040527,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 72,
+      "seconds": 7.2,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 72,
+          "score": 0.07097278535366058,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 73,
+      "seconds": 7.3,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 73,
+          "score": 0.3640238344669342,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 76,
+      "seconds": 7.6,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 76,
+          "score": 0.07727104425430298,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    },
+    {
+      "frame": 78,
+      "seconds": 7.8,
+      "priority": 0,
+      "evidence": [
+        {
+          "kind": "visual_novelty",
+          "frame": 78,
+          "score": 0.3464789092540741,
+          "threshold": 0.535248702764511
+        }
+      ],
+      "interpretation": "No review signal; safety unknown"
+    }
+  ]
+}

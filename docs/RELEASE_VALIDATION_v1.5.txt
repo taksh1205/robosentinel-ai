@@ -1,0 +1,26 @@
+RoboSentinel AI v1.5 — local release validation
+
+Python 3.13.5; PyTorch 2.10.0+cpu; OpenCV 4.13.0; NumPy 2.3.5; scikit-learn 1.8.0
+
+70 pytest tests and four subtests passed.
+37 script syntax checks passed.
+Full uninterrupted demo exited 0; 12 stages passed in approximately 81.7 seconds (sum of stage wall times):
+  neural_demo: 4.86s
+  intelligence_demo: 4.53s
+  visual_memory_demo: 5.35s
+  video_memory_demo: 5.31s
+  evidence_demo: 0.62s
+  simulation_demo: 1.10s
+  representation_benchmark: 5.14s
+  recall_benchmark: 17.20s
+  review_video_demo: 15.63s
+  shift_benchmark: 10.07s
+  paired_benchmark: 11.07s
+  workbench: 0.82s
+
+Independent saved-model CLI: 80 frames, 38 review events.
+Local manifest training CLI (generated 59-image fixture): train 8, reference 5, calibration 40, test 6. Model reloaded and analyzed a six-frame video in separate process. Smoke test only, not a performance benchmark.
+Chromium HTML-content test: paired table, model metrics, dual-channel filtering and evidence inspection; no page errors.
+Source-only audit passed. Previous v1.4 paths retained.
+
+Remaining limitations: unseen triangle recall 0% for both paired supervised classifiers at fixed threshold. No actual robot data, pretrained DINOv2/VLM execution, PEFT fine-tuning or Gazebo verification. Transformers, PEFT, Ultralytics and Streamlit absent; Hugging Face DNS lookup failed and no local cached model weights were found. Hosted CI and publication not executed. Source audit is not licensing clearance.

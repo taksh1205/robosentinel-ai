@@ -1,0 +1,73 @@
+{
+  "scope": "Generated shapes only. Same test images, pooled normal calibration, fixed alpha, epochs and training-set sizes. No real robot accuracy claim.",
+  "scenarios": {
+    "in_distribution": {
+      "baseline": {
+        "recall": 1.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "robust": {
+        "recall": 1.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    },
+    "lighting": {
+      "baseline": {
+        "recall": 1.0,
+        "normal_review_rate": 0.13,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "robust": {
+        "recall": 1.0,
+        "normal_review_rate": 0.12,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    },
+    "blur": {
+      "baseline": {
+        "recall": 1.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "robust": {
+        "recall": 1.0,
+        "normal_review_rate": 0.06,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    },
+    "unseen_triangle": {
+      "baseline": {
+        "recall": 0.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "robust": {
+        "recall": 0.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    }
+  },
+  "alpha": 0.025,
+  "training_counts": [
+    480,
+    480
+  ],
+  "calibration_count": 240,
+  "persisted_video": {
+    "frames": 80,
+    "recall": 1.0,
+    "normal_review_rate": 0.05,
+    "seconds": 0.11499205300015092
+  }
+}

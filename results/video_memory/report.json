@@ -1,0 +1,3592 @@
+{
+  "detector": "frame_difference",
+  "scope": "Visual novelty relative to reference images; not confirmed hazards or safety decisions",
+  "fps": 10.0,
+  "stride": 1,
+  "frames": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "objects": [],
+      "novelty": 0.14731134474277496,
+      "reference_matches": [
+        {
+          "id": "reference-10",
+          "distance": 0.14731134474277496
+        },
+        {
+          "id": "reference-33",
+          "distance": 0.2339865267276764
+        },
+        {
+          "id": "reference-24",
+          "distance": 0.24201318621635437
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 1,
+      "seconds": 0.1,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            10,
+            33,
+            33,
+            25
+          ],
+          "center": [
+            0.4140625,
+            0.7109375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.45975035429000854,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.45975035429000854
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.46391379833221436
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.4889318645000458
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 2,
+      "seconds": 0.2,
+      "objects": [
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            24,
+            33,
+            34,
+            25
+          ],
+          "center": [
+            0.640625,
+            0.7109375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.12688608467578888,
+      "reference_matches": [
+        {
+          "id": "reference-11",
+          "distance": 0.12688608467578888
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.15687516331672668
+        },
+        {
+          "id": "reference-4",
+          "distance": 0.20175470411777496
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 3,
+      "seconds": 0.3,
+      "objects": [
+        {
+          "track_id": 2,
+          "category": "motion_region",
+          "box": [
+            29,
+            13,
+            19,
+            19
+          ],
+          "center": [
+            0.6015625,
+            0.3515625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            38,
+            37,
+            20,
+            21
+          ],
+          "center": [
+            0.75,
+            0.7421875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1137517170200081
+        }
+      ],
+      "novelty": 0.4119008183479309,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.4119008183479309
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.4906587302684784
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.5596835613250732
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 4,
+      "seconds": 0.4,
+      "objects": [
+        {
+          "track_id": 2,
+          "category": "motion_region",
+          "box": [
+            29,
+            13,
+            28,
+            31
+          ],
+          "center": [
+            0.671875,
+            0.4453125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1171875
+        }
+      ],
+      "novelty": 0.19362379610538483,
+      "reference_matches": [
+        {
+          "id": "reference-19",
+          "distance": 0.19362379610538483
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.20738080143928528
+        },
+        {
+          "id": "reference-4",
+          "distance": 0.22359773516654968
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 5,
+      "seconds": 0.5,
+      "objects": [
+        {
+          "track_id": 3,
+          "category": "motion_region",
+          "box": [
+            12,
+            10,
+            19,
+            19
+          ],
+          "center": [
+            0.3359375,
+            0.3046875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 2,
+          "category": "motion_region",
+          "box": [
+            38,
+            25,
+            19,
+            19
+          ],
+          "center": [
+            0.7421875,
+            0.5390625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1171875
+        }
+      ],
+      "novelty": 0.1826745569705963,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.1826745569705963
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.29894712567329407
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.34651437401771545
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 6,
+      "seconds": 0.6,
+      "objects": [
+        {
+          "track_id": 3,
+          "category": "motion_region",
+          "box": [
+            12,
+            10,
+            32,
+            30
+          ],
+          "center": [
+            0.4375,
+            0.390625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.13304208098380002
+        }
+      ],
+      "novelty": 0.30633100867271423,
+      "reference_matches": [
+        {
+          "id": "reference-35",
+          "distance": 0.30633100867271423
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.32205426692962646
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.34900420904159546
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 7,
+      "seconds": 0.7,
+      "objects": [
+        {
+          "track_id": 3,
+          "category": "motion_region",
+          "box": [
+            17,
+            14,
+            27,
+            26
+          ],
+          "center": [
+            0.4765625,
+            0.421875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.05002440810494413
+        }
+      ],
+      "novelty": 0.2206382155418396,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.2206382155418396
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.3528628349304199
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.41245752573013306
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 8,
+      "seconds": 0.8,
+      "objects": [
+        {
+          "track_id": 4,
+          "category": "motion_region",
+          "box": [
+            14,
+            5,
+            22,
+            28
+          ],
+          "center": [
+            0.390625,
+            0.296875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.28209182620048523,
+      "reference_matches": [
+        {
+          "id": "reference-30",
+          "distance": 0.28209182620048523
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.29979854822158813
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.30736616253852844
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 9,
+      "seconds": 0.9,
+      "objects": [
+        {
+          "track_id": 4,
+          "category": "motion_region",
+          "box": [
+            14,
+            5,
+            20,
+            20
+          ],
+          "center": [
+            0.375,
+            0.234375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.06442352540027595
+        },
+        {
+          "track_id": 5,
+          "category": "motion_region",
+          "box": [
+            18,
+            29,
+            19,
+            19
+          ],
+          "center": [
+            0.4296875,
+            0.6015625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.19644799828529358,
+      "reference_matches": [
+        {
+          "id": "reference-15",
+          "distance": 0.19644799828529358
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.3947463929653168
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.4802701473236084
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 10,
+      "seconds": 1.0,
+      "objects": [
+        {
+          "track_id": 5,
+          "category": "motion_region",
+          "box": [
+            18,
+            19,
+            21,
+            29
+          ],
+          "center": [
+            0.4453125,
+            0.5234375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.07967217989988726
+        }
+      ],
+      "novelty": 0.33186864852905273,
+      "reference_matches": [
+        {
+          "id": "reference-32",
+          "distance": 0.33186864852905273
+        },
+        {
+          "id": "reference-35",
+          "distance": 0.3756260275840759
+        },
+        {
+          "id": "reference-8",
+          "distance": 0.4124878942966461
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 11,
+      "seconds": 1.1,
+      "objects": [
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            20,
+            18,
+            34,
+            21
+          ],
+          "center": [
+            0.578125,
+            0.4453125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.6458451151847839,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.6458451151847839
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.6513980031013489
+        },
+        {
+          "id": "reference-35",
+          "distance": 0.7040972113609314
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 12,
+      "seconds": 1.2,
+      "objects": [
+        {
+          "track_id": 7,
+          "category": "motion_region",
+          "box": [
+            7,
+            5,
+            21,
+            19
+          ],
+          "center": [
+            0.2734375,
+            0.2265625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            35,
+            20,
+            19,
+            19
+          ],
+          "center": [
+            0.6953125,
+            0.4609375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11822457773766841
+        }
+      ],
+      "novelty": 0.5486185550689697,
+      "reference_matches": [
+        {
+          "id": "reference-22",
+          "distance": 0.5486185550689697
+        },
+        {
+          "id": "reference-31",
+          "distance": 0.5565073490142822
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.5603811740875244
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 13,
+      "seconds": 1.3,
+      "objects": [
+        {
+          "track_id": 7,
+          "category": "motion_region",
+          "box": [
+            7,
+            5,
+            20,
+            19
+          ],
+          "center": [
+            0.265625,
+            0.2265625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0078125
+        },
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            30,
+            26,
+            19,
+            19
+          ],
+          "center": [
+            0.6171875,
+            0.5546875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.12203515118604147
+        }
+      ],
+      "novelty": 0.4332033097743988,
+      "reference_matches": [
+        {
+          "id": "reference-5",
+          "distance": 0.4332033097743988
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.4519449770450592
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.45705801248550415
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 14,
+      "seconds": 1.4,
+      "objects": [
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            24,
+            26,
+            25,
+            21
+          ],
+          "center": [
+            0.5703125,
+            0.5703125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.04941058844013093
+        }
+      ],
+      "novelty": 0.18052825331687927,
+      "reference_matches": [
+        {
+          "id": "reference-1",
+          "distance": 0.18052825331687927
+        },
+        {
+          "id": "reference-30",
+          "distance": 0.20227833092212677
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.22731858491897583
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 15,
+      "seconds": 1.5,
+      "objects": [
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            24,
+            26,
+            36,
+            21
+          ],
+          "center": [
+            0.65625,
+            0.5703125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0859375
+        }
+      ],
+      "novelty": 0.3704829812049866,
+      "reference_matches": [
+        {
+          "id": "reference-13",
+          "distance": 0.3704829812049866
+        },
+        {
+          "id": "reference-1",
+          "distance": 0.44264107942581177
+        },
+        {
+          "id": "reference-36",
+          "distance": 0.4676639437675476
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 16,
+      "seconds": 1.6,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            16,
+            17,
+            21,
+            21
+          ],
+          "center": [
+            0.4140625,
+            0.4296875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 6,
+          "category": "motion_region",
+          "box": [
+            41,
+            26,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.5546875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.13372845912987258
+        }
+      ],
+      "novelty": 0.128178209066391,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.128178209066391
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.26540428400039673
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.346474289894104
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 17,
+      "seconds": 1.7,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            16,
+            16,
+            23,
+            22
+          ],
+          "center": [
+            0.4296875,
+            0.421875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.017469281074217108
+        }
+      ],
+      "novelty": 0.2557048797607422,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.2557048797607422
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.3882420063018799
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.4353962540626526
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 18,
+      "seconds": 1.8,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            14,
+            16,
+            25,
+            37
+          ],
+          "center": [
+            0.4140625,
+            0.5390625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11822457773766841
+        }
+      ],
+      "novelty": 0.11287516355514526,
+      "reference_matches": [
+        {
+          "id": "reference-24",
+          "distance": 0.11287516355514526
+        },
+        {
+          "id": "reference-28",
+          "distance": 0.1501878947019577
+        },
+        {
+          "id": "reference-33",
+          "distance": 0.20066127181053162
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 19,
+      "seconds": 1.9,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            14,
+            32,
+            21,
+            21
+          ],
+          "center": [
+            0.3828125,
+            0.6640625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1288470508005519
+        },
+        {
+          "track_id": 9,
+          "category": "motion_region",
+          "box": [
+            26,
+            6,
+            19,
+            19
+          ],
+          "center": [
+            0.5546875,
+            0.2421875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.28747251629829407,
+      "reference_matches": [
+        {
+          "id": "reference-30",
+          "distance": 0.28747251629829407
+        },
+        {
+          "id": "reference-38",
+          "distance": 0.2902287542819977
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.30715981125831604
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 20,
+      "seconds": 2.0,
+      "objects": [
+        {
+          "track_id": 10,
+          "category": "motion_region",
+          "box": [
+            10,
+            6,
+            35,
+            33
+          ],
+          "center": [
+            0.4296875,
+            0.3515625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.4067995250225067,
+      "reference_matches": [
+        {
+          "id": "reference-25",
+          "distance": 0.4067995250225067
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.40791890025138855
+        },
+        {
+          "id": "reference-15",
+          "distance": 0.5209231376647949
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 21,
+      "seconds": 2.1,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            10,
+            20,
+            31,
+            28
+          ],
+          "center": [
+            0.3984375,
+            0.53125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.13372845912987258
+        }
+      ],
+      "novelty": 0.415124773979187,
+      "reference_matches": [
+        {
+          "id": "reference-32",
+          "distance": 0.415124773979187
+        },
+        {
+          "id": "reference-34",
+          "distance": 0.41594719886779785
+        },
+        {
+          "id": "reference-8",
+          "distance": 0.4807891845703125
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 22,
+      "seconds": 2.2,
+      "objects": [
+        {
+          "track_id": 11,
+          "category": "motion_region",
+          "box": [
+            22,
+            22,
+            30,
+            26
+          ],
+          "center": [
+            0.578125,
+            0.546875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.1363164633512497,
+      "reference_matches": [
+        {
+          "id": "reference-1",
+          "distance": 0.1363164633512497
+        },
+        {
+          "id": "reference-38",
+          "distance": 0.21150240302085876
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.30657583475112915
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 23,
+      "seconds": 2.3,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            8,
+            21,
+            19,
+            19
+          ],
+          "center": [
+            0.2734375,
+            0.4765625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1364394468482264
+        },
+        {
+          "track_id": 11,
+          "category": "motion_region",
+          "box": [
+            33,
+            21,
+            19,
+            21
+          ],
+          "center": [
+            0.6640625,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.10186253758129139
+        }
+      ],
+      "novelty": 0.46810221672058105,
+      "reference_matches": [
+        {
+          "id": "reference-25",
+          "distance": 0.46810221672058105
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.4710136950016022
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.5608867406845093
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 24,
+      "seconds": 2.4,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            8,
+            21,
+            32,
+            20
+          ],
+          "center": [
+            0.375,
+            0.484375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.10186253758129139
+        }
+      ],
+      "novelty": 0.16205626726150513,
+      "reference_matches": [
+        {
+          "id": "reference-30",
+          "distance": 0.16205626726150513
+        },
+        {
+          "id": "reference-21",
+          "distance": 0.20149552822113037
+        },
+        {
+          "id": "reference-12",
+          "distance": 0.21743814647197723
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 25,
+      "seconds": 2.5,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            21,
+            21,
+            20,
+            23
+          ],
+          "center": [
+            0.484375,
+            0.5078125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11185797705684651
+        }
+      ],
+      "novelty": 0.38160866498947144,
+      "reference_matches": [
+        {
+          "id": "reference-32",
+          "distance": 0.38160866498947144
+        },
+        {
+          "id": "reference-34",
+          "distance": 0.43047139048576355
+        },
+        {
+          "id": "reference-8",
+          "distance": 0.4544127583503723
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 26,
+      "seconds": 2.6,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            19,
+            17,
+            22,
+            27
+          ],
+          "center": [
+            0.46875,
+            0.4765625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.034938562148434216
+        }
+      ],
+      "novelty": 0.3096270263195038,
+      "reference_matches": [
+        {
+          "id": "reference-25",
+          "distance": 0.3096270263195038
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.322424978017807
+        },
+        {
+          "id": "reference-35",
+          "distance": 0.3870463967323303
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 27,
+      "seconds": 2.7,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            19,
+            17,
+            26,
+            23
+          ],
+          "center": [
+            0.5,
+            0.4453125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.04419417382415922
+        }
+      ],
+      "novelty": 0.27211520075798035,
+      "reference_matches": [
+        {
+          "id": "reference-25",
+          "distance": 0.27211520075798035
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.2994360029697418
+        },
+        {
+          "id": "reference-5",
+          "distance": 0.3040536642074585
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 28,
+      "seconds": 2.8,
+      "objects": [
+        {
+          "track_id": 8,
+          "category": "motion_region",
+          "box": [
+            26,
+            21,
+            24,
+            21
+          ],
+          "center": [
+            0.59375,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.10481568644530265
+        }
+      ],
+      "novelty": 0.21941684186458588,
+      "reference_matches": [
+        {
+          "id": "reference-5",
+          "distance": 0.21941684186458588
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.5131340026855469
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.517124354839325
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 29,
+      "seconds": 2.9,
+      "objects": [
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            11,
+            23,
+            38,
+            29
+          ],
+          "center": [
+            0.46875,
+            0.5859375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.101773202419281,
+      "reference_matches": [
+        {
+          "id": "reference-33",
+          "distance": 0.101773202419281
+        },
+        {
+          "id": "reference-24",
+          "distance": 0.1866733729839325
+        },
+        {
+          "id": "reference-26",
+          "distance": 0.19446665048599243
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 30,
+      "seconds": 3.0,
+      "objects": [
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            11,
+            25,
+            28,
+            27
+          ],
+          "center": [
+            0.390625,
+            0.6015625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.07967217989988726
+        }
+      ],
+      "novelty": 0.23922209441661835,
+      "reference_matches": [
+        {
+          "id": "reference-9",
+          "distance": 0.23922209441661835
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.25241246819496155
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.40205591917037964
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 31,
+      "seconds": 3.1,
+      "objects": [
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            20,
+            26,
+            23,
+            19
+          ],
+          "center": [
+            0.4921875,
+            0.5546875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11185797705684651
+        }
+      ],
+      "novelty": 0.3398429751396179,
+      "reference_matches": [
+        {
+          "id": "reference-5",
+          "distance": 0.3398429751396179
+        },
+        {
+          "id": "reference-15",
+          "distance": 0.36850711703300476
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.37614378333091736
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 32,
+      "seconds": 3.2,
+      "objects": [
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            24,
+            19,
+            32,
+            26
+          ],
+          "center": [
+            0.625,
+            0.5
+          ],
+          "detector_confidence": null,
+          "displacement": 0.14363106492851746
+        }
+      ],
+      "novelty": 0.2551446855068207,
+      "reference_matches": [
+        {
+          "id": "reference-13",
+          "distance": 0.2551446855068207
+        },
+        {
+          "id": "reference-20",
+          "distance": 0.34619104862213135
+        },
+        {
+          "id": "reference-16",
+          "distance": 0.4396239221096039
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 33,
+      "seconds": 3.3,
+      "objects": [
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            35,
+            17,
+            25,
+            22
+          ],
+          "center": [
+            0.7421875,
+            0.4375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1328125
+        }
+      ],
+      "novelty": 0.6380869150161743,
+      "reference_matches": [
+        {
+          "id": "reference-31",
+          "distance": 0.6380869150161743
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.7139678001403809
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.7372130751609802
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 34,
+      "seconds": 3.4,
+      "objects": [
+        {
+          "track_id": 13,
+          "category": "motion_region",
+          "box": [
+            36,
+            37,
+            19,
+            21
+          ],
+          "center": [
+            0.7109375,
+            0.7421875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 12,
+          "category": "motion_region",
+          "box": [
+            41,
+            17,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.4140625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.052407843222651324
+        }
+      ],
+      "novelty": 0.2188531458377838,
+      "reference_matches": [
+        {
+          "id": "reference-11",
+          "distance": 0.2188531458377838
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.2428002804517746
+        },
+        {
+          "id": "reference-0",
+          "distance": 0.30372434854507446
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 35,
+      "seconds": 3.5,
+      "objects": [
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            30,
+            12,
+            19,
+            19
+          ],
+          "center": [
+            0.6171875,
+            0.3359375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 13,
+          "category": "motion_region",
+          "box": [
+            36,
+            38,
+            19,
+            20
+          ],
+          "center": [
+            0.7109375,
+            0.75
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0078125
+        }
+      ],
+      "novelty": 0.5430064797401428,
+      "reference_matches": [
+        {
+          "id": "reference-35",
+          "distance": 0.5430064797401428
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.7184600830078125
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.7439551949501038
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 36,
+      "seconds": 3.6,
+      "objects": [
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            30,
+            10,
+            28,
+            21
+          ],
+          "center": [
+            0.6875,
+            0.3203125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.07202769107260068
+        }
+      ],
+      "novelty": 0.5009515881538391,
+      "reference_matches": [
+        {
+          "id": "reference-35",
+          "distance": 0.5009515881538391
+        },
+        {
+          "id": "reference-31",
+          "distance": 0.538384735584259
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.5864439606666565
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 37,
+      "seconds": 3.7,
+      "objects": [
+        {
+          "track_id": 15,
+          "category": "motion_region",
+          "box": [
+            25,
+            41,
+            19,
+            19
+          ],
+          "center": [
+            0.5390625,
+            0.7890625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            37,
+            10,
+            21,
+            21
+          ],
+          "center": [
+            0.7421875,
+            0.3203125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0546875
+        }
+      ],
+      "novelty": 0.300345242023468,
+      "reference_matches": [
+        {
+          "id": "reference-2",
+          "distance": 0.300345242023468
+        },
+        {
+          "id": "reference-0",
+          "distance": 0.3139699399471283
+        },
+        {
+          "id": "reference-33",
+          "distance": 0.46839866042137146
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 38,
+      "seconds": 3.8,
+      "objects": [
+        {
+          "track_id": 15,
+          "category": "motion_region",
+          "box": [
+            25,
+            41,
+            19,
+            19
+          ],
+          "center": [
+            0.5390625,
+            0.7890625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        },
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            40,
+            15,
+            21,
+            21
+          ],
+          "center": [
+            0.7890625,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.09110862335695782
+        }
+      ],
+      "novelty": 0.6021499037742615,
+      "reference_matches": [
+        {
+          "id": "reference-31",
+          "distance": 0.6021499037742615
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.6995965242385864
+        },
+        {
+          "id": "reference-35",
+          "distance": 0.7143567204475403
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 39,
+      "seconds": 3.9,
+      "objects": [
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            29,
+            16,
+            31,
+            27
+          ],
+          "center": [
+            0.6953125,
+            0.4609375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11267347735824966
+        }
+      ],
+      "novelty": 0.3802659213542938,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.3802659213542938
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.46748414635658264
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.4835255444049835
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 40,
+      "seconds": 4.0,
+      "objects": [
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            29,
+            8,
+            22,
+            35
+          ],
+          "center": [
+            0.625,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.09407495764681481
+        }
+      ],
+      "novelty": 0.4232444167137146,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.4232444167137146
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.4500867426395416
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.5480737686157227
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 41,
+      "seconds": 4.1,
+      "objects": [
+        {
+          "track_id": 14,
+          "category": "motion_region",
+          "box": [
+            32,
+            8,
+            19,
+            20
+          ],
+          "center": [
+            0.6484375,
+            0.28125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1195082698498309
+        },
+        {
+          "track_id": 16,
+          "category": "motion_region",
+          "box": [
+            37,
+            33,
+            19,
+            19
+          ],
+          "center": [
+            0.7265625,
+            0.6640625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.47816339135169983,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.47816339135169983
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.5379736423492432
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.557851254940033
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 42,
+      "seconds": 4.2,
+      "objects": [
+        {
+          "track_id": 17,
+          "category": "motion_region",
+          "box": [
+            10,
+            39,
+            20,
+            20
+          ],
+          "center": [
+            0.3125,
+            0.765625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 16,
+          "category": "motion_region",
+          "box": [
+            37,
+            33,
+            19,
+            19
+          ],
+          "center": [
+            0.7265625,
+            0.6640625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        }
+      ],
+      "novelty": 0.7772343158721924,
+      "reference_matches": [
+        {
+          "id": "reference-31",
+          "distance": 0.7772343158721924
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.7880081534385681
+        },
+        {
+          "id": "reference-8",
+          "distance": 0.7979848384857178
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 43,
+      "seconds": 4.3,
+      "objects": [
+        {
+          "track_id": 17,
+          "category": "motion_region",
+          "box": [
+            10,
+            39,
+            20,
+            21
+          ],
+          "center": [
+            0.3125,
+            0.7734375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0078125
+        },
+        {
+          "track_id": 18,
+          "category": "motion_region",
+          "box": [
+            41,
+            23,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.5078125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.32696226239204407,
+      "reference_matches": [
+        {
+          "id": "reference-13",
+          "distance": 0.32696226239204407
+        },
+        {
+          "id": "reference-36",
+          "distance": 0.4685330390930176
+        },
+        {
+          "id": "reference-1",
+          "distance": 0.49650076031684875
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 44,
+      "seconds": 4.4,
+      "objects": [
+        {
+          "track_id": 18,
+          "category": "motion_region",
+          "box": [
+            38,
+            17,
+            22,
+            25
+          ],
+          "center": [
+            0.765625,
+            0.4609375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.052407843222651324
+        }
+      ],
+      "novelty": 0.20821183919906616,
+      "reference_matches": [
+        {
+          "id": "reference-38",
+          "distance": 0.20821183919906616
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.2164309024810791
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.26070094108581543
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 45,
+      "seconds": 4.5,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            11,
+            12,
+            19,
+            19
+          ],
+          "center": [
+            0.3203125,
+            0.3359375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 18,
+          "category": "motion_region",
+          "box": [
+            37,
+            17,
+            20,
+            20
+          ],
+          "center": [
+            0.734375,
+            0.421875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.05002440810494413
+        }
+      ],
+      "novelty": 0.23732711374759674,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.23732711374759674
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.3497392535209656
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.36823832988739014
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 46,
+      "seconds": 4.6,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            11,
+            12,
+            19,
+            29
+          ],
+          "center": [
+            0.3203125,
+            0.4140625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.078125
+        }
+      ],
+      "novelty": 0.23769241571426392,
+      "reference_matches": [
+        {
+          "id": "reference-7",
+          "distance": 0.23769241571426392
+        },
+        {
+          "id": "reference-21",
+          "distance": 0.2868792712688446
+        },
+        {
+          "id": "reference-3",
+          "distance": 0.32370781898498535
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 47,
+      "seconds": 4.7,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            11,
+            22,
+            19,
+            19
+          ],
+          "center": [
+            0.3203125,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.078125
+        },
+        {
+          "track_id": 20,
+          "category": "motion_region",
+          "box": [
+            37,
+            7,
+            19,
+            19
+          ],
+          "center": [
+            0.7265625,
+            0.2578125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.45129480957984924,
+      "reference_matches": [
+        {
+          "id": "reference-35",
+          "distance": 0.45129480957984924
+        },
+        {
+          "id": "reference-31",
+          "distance": 0.46165546774864197
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.5479276776313782
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 48,
+      "seconds": 4.8,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            6,
+            20,
+            19,
+            19
+          ],
+          "center": [
+            0.2421875,
+            0.4609375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08414320011147662
+        },
+        {
+          "track_id": 20,
+          "category": "motion_region",
+          "box": [
+            37,
+            7,
+            19,
+            19
+          ],
+          "center": [
+            0.7265625,
+            0.2578125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        }
+      ],
+      "novelty": 0.14785103499889374,
+      "reference_matches": [
+        {
+          "id": "reference-12",
+          "distance": 0.14785103499889374
+        },
+        {
+          "id": "reference-29",
+          "distance": 0.20135927200317383
+        },
+        {
+          "id": "reference-21",
+          "distance": 0.2552052438259125
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 49,
+      "seconds": 4.9,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            6,
+            12,
+            33,
+            27
+          ],
+          "center": [
+            0.3515625,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.12597277731716483
+        }
+      ],
+      "novelty": 0.18541181087493896,
+      "reference_matches": [
+        {
+          "id": "reference-32",
+          "distance": 0.18541181087493896
+        },
+        {
+          "id": "reference-34",
+          "distance": 0.29683738946914673
+        },
+        {
+          "id": "reference-8",
+          "distance": 0.3919486105442047
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 50,
+      "seconds": 5.0,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            9,
+            10,
+            30,
+            21
+          ],
+          "center": [
+            0.375,
+            0.3203125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08156489460086368
+        }
+      ],
+      "novelty": 0.16856344044208527,
+      "reference_matches": [
+        {
+          "id": "reference-3",
+          "distance": 0.16856344044208527
+        },
+        {
+          "id": "reference-7",
+          "distance": 0.20137260854244232
+        },
+        {
+          "id": "reference-21",
+          "distance": 0.2320263832807541
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 51,
+      "seconds": 5.1,
+      "objects": [
+        {
+          "track_id": 19,
+          "category": "motion_region",
+          "box": [
+            9,
+            10,
+            19,
+            19
+          ],
+          "center": [
+            0.2890625,
+            0.3046875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08734640537108554
+        },
+        {
+          "track_id": 21,
+          "category": "motion_region",
+          "box": [
+            39,
+            16,
+            19,
+            19
+          ],
+          "center": [
+            0.7578125,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.47101637721061707,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.47101637721061707
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.5676839351654053
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.5994674563407898
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 52,
+      "seconds": 5.2,
+      "objects": [
+        {
+          "track_id": 22,
+          "category": "motion_region",
+          "box": [
+            22,
+            16,
+            36,
+            32
+          ],
+          "center": [
+            0.625,
+            0.5
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.2898928225040436,
+      "reference_matches": [
+        {
+          "id": "reference-9",
+          "distance": 0.2898928225040436
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.31262338161468506
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.3217662572860718
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 53,
+      "seconds": 5.3,
+      "objects": [
+        {
+          "track_id": 22,
+          "category": "motion_region",
+          "box": [
+            23,
+            28,
+            28,
+            26
+          ],
+          "center": [
+            0.578125,
+            0.640625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.14823176532039278
+        }
+      ],
+      "novelty": 0.19578340649604797,
+      "reference_matches": [
+        {
+          "id": "reference-19",
+          "distance": 0.19578340649604797
+        },
+        {
+          "id": "reference-0",
+          "distance": 0.22408410906791687
+        },
+        {
+          "id": "reference-2",
+          "distance": 0.2326497733592987
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 54,
+      "seconds": 5.4,
+      "objects": [
+        {
+          "track_id": 22,
+          "category": "motion_region",
+          "box": [
+            21,
+            29,
+            30,
+            25
+          ],
+          "center": [
+            0.5625,
+            0.6484375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.017469281074217108
+        }
+      ],
+      "novelty": 0.1956557333469391,
+      "reference_matches": [
+        {
+          "id": "reference-28",
+          "distance": 0.1956557333469391
+        },
+        {
+          "id": "reference-30",
+          "distance": 0.24580344557762146
+        },
+        {
+          "id": "reference-12",
+          "distance": 0.24938522279262543
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 55,
+      "seconds": 5.5,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            14,
+            24,
+            27,
+            24
+          ],
+          "center": [
+            0.4296875,
+            0.5625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.35292378067970276,
+      "reference_matches": [
+        {
+          "id": "reference-15",
+          "distance": 0.35292378067970276
+        },
+        {
+          "id": "reference-7",
+          "distance": 0.40759170055389404
+        },
+        {
+          "id": "reference-14",
+          "distance": 0.42271527647972107
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 56,
+      "seconds": 5.6,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            14,
+            15,
+            34,
+            28
+          ],
+          "center": [
+            0.484375,
+            0.453125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.12228496751951975
+        }
+      ],
+      "novelty": 0.03764497861266136,
+      "reference_matches": [
+        {
+          "id": "reference-20",
+          "distance": 0.03764497861266136
+        },
+        {
+          "id": "reference-38",
+          "distance": 0.2499736249446869
+        },
+        {
+          "id": "reference-13",
+          "distance": 0.30420199036598206
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 57,
+      "seconds": 5.7,
+      "objects": [
+        {
+          "track_id": 24,
+          "category": "motion_region",
+          "box": [
+            27,
+            15,
+            31,
+            38
+          ],
+          "center": [
+            0.6640625,
+            0.53125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.5650562047958374,
+      "reference_matches": [
+        {
+          "id": "reference-36",
+          "distance": 0.5650562047958374
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.6992769837379456
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.7677203416824341
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 58,
+      "seconds": 5.8,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            13,
+            24,
+            20,
+            19
+          ],
+          "center": [
+            0.359375,
+            0.5234375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.14341843555223296
+        },
+        {
+          "track_id": 25,
+          "category": "motion_region",
+          "box": [
+            39,
+            34,
+            19,
+            19
+          ],
+          "center": [
+            0.7578125,
+            0.6796875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.25835373997688293,
+      "reference_matches": [
+        {
+          "id": "reference-7",
+          "distance": 0.25835373997688293
+        },
+        {
+          "id": "reference-28",
+          "distance": 0.27028876543045044
+        },
+        {
+          "id": "reference-21",
+          "distance": 0.3045775890350342
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 59,
+      "seconds": 5.9,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            13,
+            22,
+            20,
+            21
+          ],
+          "center": [
+            0.359375,
+            0.5078125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.015625
+        }
+      ],
+      "novelty": 0.36117908358573914,
+      "reference_matches": [
+        {
+          "id": "reference-9",
+          "distance": 0.36117908358573914
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.3669840097427368
+        },
+        {
+          "id": "reference-15",
+          "distance": 0.4000380039215088
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 60,
+      "seconds": 6.0,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            11,
+            22,
+            22,
+            33
+          ],
+          "center": [
+            0.34375,
+            0.6015625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.09504316453590968
+        }
+      ],
+      "novelty": 0.5755701661109924,
+      "reference_matches": [
+        {
+          "id": "reference-15",
+          "distance": 0.5755701661109924
+        },
+        {
+          "id": "reference-26",
+          "distance": 0.648494303226471
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.6946912407875061
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 61,
+      "seconds": 6.1,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            11,
+            30,
+            35,
+            26
+          ],
+          "center": [
+            0.4453125,
+            0.671875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.12352647110032731
+        }
+      ],
+      "novelty": 0.43019160628318787,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.43019160628318787
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.4434426724910736
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.4680830240249634
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 62,
+      "seconds": 6.2,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            5,
+            24,
+            21,
+            20
+          ],
+          "center": [
+            0.2421875,
+            0.53125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            27,
+            30,
+            19,
+            19
+          ],
+          "center": [
+            0.5703125,
+            0.6171875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1364394468482264
+        }
+      ],
+      "novelty": 0.15484468638896942,
+      "reference_matches": [
+        {
+          "id": "reference-23",
+          "distance": 0.15484468638896942
+        },
+        {
+          "id": "reference-10",
+          "distance": 0.2115650177001953
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.2267419993877411
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 63,
+      "seconds": 6.3,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            5,
+            23,
+            21,
+            21
+          ],
+          "center": [
+            0.2421875,
+            0.5234375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0078125
+        },
+        {
+          "track_id": 27,
+          "category": "motion_region",
+          "box": [
+            38,
+            32,
+            19,
+            19
+          ],
+          "center": [
+            0.7421875,
+            0.6484375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.3928820490837097,
+      "reference_matches": [
+        {
+          "id": "reference-36",
+          "distance": 0.3928820490837097
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.6340029239654541
+        },
+        {
+          "id": "reference-5",
+          "distance": 0.7043138146400452
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 64,
+      "seconds": 6.4,
+      "objects": [
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            36,
+            35,
+            8,
+            13
+          ],
+          "center": [
+            0.625,
+            0.6484375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.06298638865858242
+        },
+        {
+          "track_id": 27,
+          "category": "motion_region",
+          "box": [
+            47,
+            32,
+            10,
+            19
+          ],
+          "center": [
+            0.8125,
+            0.6484375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0703125
+        }
+      ],
+      "novelty": 0.6645659804344177,
+      "reference_matches": [
+        {
+          "id": "reference-9",
+          "distance": 0.6645659804344177
+        },
+        {
+          "id": "reference-6",
+          "distance": 0.6694204211235046
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.6705643534660339
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 65,
+      "seconds": 6.5,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            11,
+            26,
+            19,
+            19
+          ],
+          "center": [
+            0.3203125,
+            0.5546875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08414320011147662
+        },
+        {
+          "track_id": 23,
+          "category": "motion_region",
+          "box": [
+            36,
+            32,
+            19,
+            20
+          ],
+          "center": [
+            0.7109375,
+            0.65625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08629188294677548
+        }
+      ],
+      "novelty": 0.4212724268436432,
+      "reference_matches": [
+        {
+          "id": "reference-15",
+          "distance": 0.4212724268436432
+        },
+        {
+          "id": "reference-26",
+          "distance": 0.4294799566268921
+        },
+        {
+          "id": "reference-33",
+          "distance": 0.4862435460090637
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 66,
+      "seconds": 6.6,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            11,
+            26,
+            27,
+            27
+          ],
+          "center": [
+            0.3828125,
+            0.6171875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.08838834764831845
+        }
+      ],
+      "novelty": 0.06192760169506073,
+      "reference_matches": [
+        {
+          "id": "reference-23",
+          "distance": 0.06192760169506073
+        },
+        {
+          "id": "reference-10",
+          "distance": 0.15760298073291779
+        },
+        {
+          "id": "reference-4",
+          "distance": 0.19773980975151062
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 67,
+      "seconds": 6.7,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            12,
+            34,
+            26,
+            26
+          ],
+          "center": [
+            0.390625,
+            0.734375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.11744762795603834
+        }
+      ],
+      "novelty": 0.5841872692108154,
+      "reference_matches": [
+        {
+          "id": "reference-26",
+          "distance": 0.5841872692108154
+        },
+        {
+          "id": "reference-33",
+          "distance": 0.6363053321838379
+        },
+        {
+          "id": "reference-15",
+          "distance": 0.6970365047454834
+        }
+      ],
+      "review": true
+    },
+    {
+      "frame": 68,
+      "seconds": 6.8,
+      "objects": [
+        {
+          "track_id": 26,
+          "category": "motion_region",
+          "box": [
+            12,
+            41,
+            19,
+            19
+          ],
+          "center": [
+            0.3359375,
+            0.7890625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.07733980419227864
+        },
+        {
+          "track_id": 28,
+          "category": "motion_region",
+          "box": [
+            41,
+            21,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.4765625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.3136307895183563,
+      "reference_matches": [
+        {
+          "id": "reference-38",
+          "distance": 0.3136307895183563
+        },
+        {
+          "id": "reference-1",
+          "distance": 0.3192928433418274
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.33227717876434326
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 69,
+      "seconds": 6.9,
+      "objects": [
+        {
+          "track_id": 28,
+          "category": "motion_region",
+          "box": [
+            35,
+            21,
+            25,
+            30
+          ],
+          "center": [
+            0.7421875,
+            0.5625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.09789034442298178
+        }
+      ],
+      "novelty": 0.4701968729496002,
+      "reference_matches": [
+        {
+          "id": "reference-34",
+          "distance": 0.4701968729496002
+        },
+        {
+          "id": "reference-27",
+          "distance": 0.5487109422683716
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.5807989239692688
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 70,
+      "seconds": 7.0,
+      "objects": [
+        {
+          "track_id": 29,
+          "category": "motion_region",
+          "box": [
+            10,
+            22,
+            21,
+            19
+          ],
+          "center": [
+            0.3203125,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 28,
+          "category": "motion_region",
+          "box": [
+            35,
+            32,
+            19,
+            19
+          ],
+          "center": [
+            0.6953125,
+            0.6484375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.09789034442298178
+        }
+      ],
+      "novelty": 0.3628704249858856,
+      "reference_matches": [
+        {
+          "id": "reference-15",
+          "distance": 0.3628704249858856
+        },
+        {
+          "id": "reference-9",
+          "distance": 0.5233151912689209
+        },
+        {
+          "id": "reference-25",
+          "distance": 0.5301904082298279
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 71,
+      "seconds": 7.1,
+      "objects": [
+        {
+          "track_id": 29,
+          "category": "motion_region",
+          "box": [
+            10,
+            22,
+            21,
+            19
+          ],
+          "center": [
+            0.3203125,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        },
+        {
+          "track_id": 30,
+          "category": "motion_region",
+          "box": [
+            41,
+            23,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.5078125
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.23589682579040527,
+      "reference_matches": [
+        {
+          "id": "reference-23",
+          "distance": 0.23589682579040527
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.24067088961601257
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.24122510850429535
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 72,
+      "seconds": 7.2,
+      "objects": [
+        {
+          "track_id": 31,
+          "category": "motion_region",
+          "box": [
+            14,
+            37,
+            20,
+            20
+          ],
+          "center": [
+            0.375,
+            0.734375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 30,
+          "category": "motion_region",
+          "box": [
+            41,
+            23,
+            19,
+            19
+          ],
+          "center": [
+            0.7890625,
+            0.5078125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        }
+      ],
+      "novelty": 0.07097278535366058,
+      "reference_matches": [
+        {
+          "id": "reference-10",
+          "distance": 0.07097278535366058
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.11555808037519455
+        },
+        {
+          "id": "reference-28",
+          "distance": 0.2319764643907547
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 73,
+      "seconds": 7.3,
+      "objects": [
+        {
+          "track_id": 31,
+          "category": "motion_region",
+          "box": [
+            14,
+            37,
+            21,
+            20
+          ],
+          "center": [
+            0.3828125,
+            0.734375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0078125
+        },
+        {
+          "track_id": 32,
+          "category": "motion_region",
+          "box": [
+            29,
+            16,
+            19,
+            19
+          ],
+          "center": [
+            0.6015625,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.3640238344669342,
+      "reference_matches": [
+        {
+          "id": "reference-20",
+          "distance": 0.3640238344669342
+        },
+        {
+          "id": "reference-5",
+          "distance": 0.38577327132225037
+        },
+        {
+          "id": "reference-13",
+          "distance": 0.4083886444568634
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 74,
+      "seconds": 7.4,
+      "objects": [
+        {
+          "track_id": 30,
+          "category": "motion_region",
+          "box": [
+            29,
+            16,
+            30,
+            31
+          ],
+          "center": [
+            0.6875,
+            0.4921875
+          ],
+          "detector_confidence": null,
+          "displacement": 0.10275739404660864
+        }
+      ],
+      "novelty": 0.3522300720214844,
+      "reference_matches": [
+        {
+          "id": "reference-13",
+          "distance": 0.3522300720214844
+        },
+        {
+          "id": "reference-1",
+          "distance": 0.36387282609939575
+        },
+        {
+          "id": "reference-36",
+          "distance": 0.43943047523498535
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 75,
+      "seconds": 7.5,
+      "objects": [
+        {
+          "track_id": 33,
+          "category": "motion_region",
+          "box": [
+            13,
+            5,
+            19,
+            19
+          ],
+          "center": [
+            0.3515625,
+            0.2265625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 30,
+          "category": "motion_region",
+          "box": [
+            38,
+            26,
+            21,
+            21
+          ],
+          "center": [
+            0.7578125,
+            0.5703125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.10510643786776336
+        }
+      ],
+      "novelty": 0.24792589247226715,
+      "reference_matches": [
+        {
+          "id": "reference-30",
+          "distance": 0.24792589247226715
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.2838570773601532
+        },
+        {
+          "id": "reference-23",
+          "distance": 0.3011545240879059
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 76,
+      "seconds": 7.6,
+      "objects": [
+        {
+          "track_id": 33,
+          "category": "motion_region",
+          "box": [
+            13,
+            5,
+            19,
+            19
+          ],
+          "center": [
+            0.3515625,
+            0.2265625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.0
+        },
+        {
+          "track_id": 34,
+          "category": "motion_region",
+          "box": [
+            27,
+            40,
+            19,
+            19
+          ],
+          "center": [
+            0.5703125,
+            0.7734375
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.07727104425430298,
+      "reference_matches": [
+        {
+          "id": "reference-4",
+          "distance": 0.07727104425430298
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.13852424919605255
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.16021007299423218
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 77,
+      "seconds": 7.7,
+      "objects": [
+        {
+          "track_id": 30,
+          "category": "motion_region",
+          "box": [
+            27,
+            22,
+            28,
+            37
+          ],
+          "center": [
+            0.640625,
+            0.6328125
+          ],
+          "detector_confidence": null,
+          "displacement": 0.1328125
+        }
+      ],
+      "novelty": 0.1922149360179901,
+      "reference_matches": [
+        {
+          "id": "reference-1",
+          "distance": 0.1922149360179901
+        },
+        {
+          "id": "reference-38",
+          "distance": 0.23932568728923798
+        },
+        {
+          "id": "reference-19",
+          "distance": 0.31691786646842957
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 78,
+      "seconds": 7.8,
+      "objects": [
+        {
+          "track_id": 35,
+          "category": "motion_region",
+          "box": [
+            24,
+            13,
+            31,
+            28
+          ],
+          "center": [
+            0.6171875,
+            0.421875
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ],
+      "novelty": 0.3464789092540741,
+      "reference_matches": [
+        {
+          "id": "reference-35",
+          "distance": 0.3464789092540741
+        },
+        {
+          "id": "reference-32",
+          "distance": 0.3938750624656677
+        },
+        {
+          "id": "reference-34",
+          "distance": 0.47245585918426514
+        }
+      ],
+      "review": false
+    },
+    {
+      "frame": 79,
+      "seconds": 7.9,
+      "objects": [
+        {
+          "track_id": 35,
+          "category": "motion_region",
+          "box": [
+            24,
+            13,
+            33,
+            25
+          ],
+          "center": [
+            0.6328125,
+            0.3984375
+          ],
+          "detector_confidence": null,
+          "displacement": 0.028168369339562415
+        }
+      ],
+      "novelty": 0.22054357826709747,
+      "reference_matches": [
+        {
+          "id": "reference-23",
+          "distance": 0.22054357826709747
+        },
+        {
+          "id": "reference-38",
+          "distance": 0.22724351286888123
+        },
+        {
+          "id": "reference-17",
+          "distance": 0.24809406697750092
+        }
+      ],
+      "review": false
+    }
+  ],
+  "threshold": 0.535248702764511,
+  "calibration_quantile": 0.95,
+  "events": [
+    {
+      "start_seconds": 1.1,
+      "end_seconds": 1.2,
+      "peak_novelty": 0.6458451151847839,
+      "frames": 2
+    },
+    {
+      "start_seconds": 3.3,
+      "end_seconds": 3.3,
+      "peak_novelty": 0.6380869150161743,
+      "frames": 1
+    },
+    {
+      "start_seconds": 3.5,
+      "end_seconds": 3.5,
+      "peak_novelty": 0.5430064797401428,
+      "frames": 1
+    },
+    {
+      "start_seconds": 3.8,
+      "end_seconds": 3.8,
+      "peak_novelty": 0.6021499037742615,
+      "frames": 1
+    },
+    {
+      "start_seconds": 4.2,
+      "end_seconds": 4.2,
+      "peak_novelty": 0.7772343158721924,
+      "frames": 1
+    },
+    {
+      "start_seconds": 5.7,
+      "end_seconds": 5.7,
+      "peak_novelty": 0.5650562047958374,
+      "frames": 1
+    },
+    {
+      "start_seconds": 6.0,
+      "end_seconds": 6.0,
+      "peak_novelty": 0.5755701661109924,
+      "frames": 1
+    },
+    {
+      "start_seconds": 6.4,
+      "end_seconds": 6.4,
+      "peak_novelty": 0.6645659804344177,
+      "frames": 1
+    },
+    {
+      "start_seconds": 6.7,
+      "end_seconds": 6.7,
+      "peak_novelty": 0.5841872692108154,
+      "frames": 1
+    }
+  ],
+  "benchmark": {
+    "scope": "Generated shapes, not real-world hazards",
+    "average_precision": 0.6139474673826276,
+    "roc_auc": 0.689375,
+    "frames": 80,
+    "review_frames": 10
+  }
+}

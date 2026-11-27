@@ -1,0 +1,418 @@
+{
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "average_precision": 1.0,
+  "predictions": [
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o00",
+      "category": "pedestrian",
+      "score": 0.9952001571655273,
+      "ensemble_disagreement": 0.004207650665193796,
+      "review": false,
+      "evidence": {
+        "relevance": 0.9523809552192688,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.05000000074505806
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o01",
+      "category": "tree",
+      "score": 1.8339605958317406e-05,
+      "ensemble_disagreement": 1.6156396668520756e-05,
+      "review": false,
+      "evidence": {
+        "relevance": 0.6560349464416504,
+        "group_log_lift": -0.6567795276641846,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.5243090987205505
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o02",
+      "category": "curb",
+      "score": 0.8968737125396729,
+      "ensemble_disagreement": 0.03311039134860039,
+      "review": false,
+      "evidence": {
+        "relevance": 0.907457172870636,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.10198038816452026
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o03",
+      "category": "sign",
+      "score": 0.0002752673754002899,
+      "ensemble_disagreement": 0.00019777684065047652,
+      "review": false,
+      "evidence": {
+        "relevance": 0.6646814942359924,
+        "group_log_lift": -0.2513144314289093,
+        "context_log_lift": 0.09531018137931824,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.5044799447059631
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o04",
+      "category": "scooter",
+      "score": 0.999993622303009,
+      "ensemble_disagreement": 8.656342288304586e-06,
+      "review": false,
+      "evidence": {
+        "relevance": 0.8705791234970093,
+        "group_log_lift": 0.4418327510356903,
+        "context_log_lift": 0.09531018137931824,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.14866068959236145
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o05",
+      "category": "tree",
+      "score": 2.1722667952417396e-05,
+      "ensemble_disagreement": 1.8391197954770178e-05,
+      "review": false,
+      "evidence": {
+        "relevance": 0.668907642364502,
+        "group_log_lift": -0.6567795276641846,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.4949747323989868
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o06",
+      "category": "pedestrian",
+      "score": 0.06786197423934937,
+      "ensemble_disagreement": 0.029355192556977272,
+      "review": false,
+      "evidence": {
+        "relevance": 0.8496768474578857,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.17691805958747864
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o07",
+      "category": "curb",
+      "score": 0.003168021095916629,
+      "ensemble_disagreement": 0.00171095656696707,
+      "review": false,
+      "evidence": {
+        "relevance": 0.7772840261459351,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.2865309715270996
+      }
+    }
+  ],
+  "elapsed_seconds": 1.9391206870000133,
+  "scope": "synthetic smoke test only",
+  "attention_baseline": {
+    "task": "ranked annotated object triage, not video anomaly detection",
+    "n_train": 8,
+    "n_test": 8,
+    "n_test_frames": 2,
+    "top_k": 2,
+    "variants": {
+      "no_attention": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.6666666666666666,
+        "selected": 4,
+        "hazards_selected": 2,
+        "labeled_hazards": 3,
+        "frames": [
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-0",
+            "selected": [
+              "o00",
+              "o01"
+            ]
+          },
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-1",
+            "selected": [
+              "o04",
+              "o05"
+            ]
+          }
+        ]
+      },
+      "relevance_only": {
+        "precision_at_k": 0.75,
+        "recall_at_k": 1.0,
+        "selected": 4,
+        "hazards_selected": 3,
+        "labeled_hazards": 3,
+        "frames": [
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-0",
+            "selected": [
+              "o00",
+              "o02"
+            ]
+          },
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-1",
+            "selected": [
+              "o04",
+              "o06"
+            ]
+          }
+        ]
+      },
+      "group_only": {
+        "precision_at_k": 0.75,
+        "recall_at_k": 1.0,
+        "selected": 4,
+        "hazards_selected": 3,
+        "labeled_hazards": 3,
+        "frames": [
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-0",
+            "selected": [
+              "o00",
+              "o02"
+            ]
+          },
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-1",
+            "selected": [
+              "o04",
+              "o06"
+            ]
+          }
+        ]
+      },
+      "context_only": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.6666666666666666,
+        "selected": 4,
+        "hazards_selected": 2,
+        "labeled_hazards": 3,
+        "frames": [
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-0",
+            "selected": [
+              "o03",
+              "o00"
+            ]
+          },
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-1",
+            "selected": [
+              "o04",
+              "o05"
+            ]
+          }
+        ]
+      },
+      "full_attention": {
+        "precision_at_k": 0.75,
+        "recall_at_k": 1.0,
+        "selected": 4,
+        "hazards_selected": 3,
+        "labeled_hazards": 3,
+        "frames": [
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-0",
+            "selected": [
+              "o00",
+              "o02"
+            ]
+          },
+          {
+            "video_id": "synthetic-test-video",
+            "frame_id": "frame-1",
+            "selected": [
+              "o04",
+              "o06"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "review_queue": [
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o02",
+      "category": "curb",
+      "score": 0.8968737125396729,
+      "ensemble_disagreement": 0.03311039134860039,
+      "review": false,
+      "evidence": {
+        "relevance": 0.907457172870636,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.10198038816452026
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o06",
+      "category": "pedestrian",
+      "score": 0.06786197423934937,
+      "ensemble_disagreement": 0.029355192556977272,
+      "review": false,
+      "evidence": {
+        "relevance": 0.8496768474578857,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.17691805958747864
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o00",
+      "category": "pedestrian",
+      "score": 0.9952001571655273,
+      "ensemble_disagreement": 0.004207650665193796,
+      "review": false,
+      "evidence": {
+        "relevance": 0.9523809552192688,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.05000000074505806
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o07",
+      "category": "curb",
+      "score": 0.003168021095916629,
+      "ensemble_disagreement": 0.00171095656696707,
+      "review": false,
+      "evidence": {
+        "relevance": 0.7772840261459351,
+        "group_log_lift": 0.036367643624544144,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.2865309715270996
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o03",
+      "category": "sign",
+      "score": 0.0002752673754002899,
+      "ensemble_disagreement": 0.00019777684065047652,
+      "review": false,
+      "evidence": {
+        "relevance": 0.6646814942359924,
+        "group_log_lift": -0.2513144314289093,
+        "context_log_lift": 0.09531018137931824,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.5044799447059631
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o05",
+      "category": "tree",
+      "score": 2.1722667952417396e-05,
+      "ensemble_disagreement": 1.8391197954770178e-05,
+      "review": false,
+      "evidence": {
+        "relevance": 0.668907642364502,
+        "group_log_lift": -0.6567795276641846,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.4949747323989868
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-0",
+      "object_id": "o01",
+      "category": "tree",
+      "score": 1.8339605958317406e-05,
+      "ensemble_disagreement": 1.6156396668520756e-05,
+      "review": false,
+      "evidence": {
+        "relevance": 0.6560349464416504,
+        "group_log_lift": -0.6567795276641846,
+        "context_log_lift": -0.12783336639404297,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.5243090987205505
+      }
+    },
+    {
+      "video_id": "synthetic-test-video",
+      "frame_id": "frame-1",
+      "object_id": "o04",
+      "category": "scooter",
+      "score": 0.999993622303009,
+      "ensemble_disagreement": 8.656342288304586e-06,
+      "review": false,
+      "evidence": {
+        "relevance": 0.8705791234970093,
+        "group_log_lift": 0.4418327510356903,
+        "context_log_lift": 0.09531018137931824,
+        "approach_proxy": 0.0,
+        "has_previous": 0.0,
+        "image_distance": 0.14866068959236145
+      }
+    }
+  ]
+}

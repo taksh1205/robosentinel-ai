@@ -1,0 +1,1115 @@
+{
+  "detector": "frame_difference",
+  "scope": "Image-plane observations only; no collision or safety inference",
+  "fps": 10.0,
+  "stride": 1,
+  "frames": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "objects": []
+    },
+    {
+      "frame": 1,
+      "seconds": 0.1,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            7,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.071875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            38,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.265625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": null
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "seconds": 0.2,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            10,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.090625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000003
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            41,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.284375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "seconds": 0.3,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            13,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.109375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000003
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            44,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.303125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "seconds": 0.4,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            16,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.128125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            47,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.321875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "seconds": 0.5,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            19,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.146875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000017
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            50,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.340625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "seconds": 0.6,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            22,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.165625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            53,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.359375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "seconds": 0.7,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            25,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.184375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000017
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            56,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.378125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "seconds": 0.8,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            28,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.203125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            59,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.396875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "seconds": 0.9,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            31,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.221875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            62,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.415625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "seconds": 1.0,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            34,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.240625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000017
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            65,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.434375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "seconds": 1.1,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            37,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.259375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000017
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            68,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.453125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "seconds": 1.2,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            40,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.278125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            71,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.471875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "seconds": 1.3,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            43,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.296875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            74,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.490625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        }
+      ]
+    },
+    {
+      "frame": 14,
+      "seconds": 1.4,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            46,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.315625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            77,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.509375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 15,
+      "seconds": 1.5,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            49,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.334375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            80,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.528125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "seconds": 1.6,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            52,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.353125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            83,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.546875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 17,
+      "seconds": 1.7,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            55,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.371875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            86,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.565625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "seconds": 1.8,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            58,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.390625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            89,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.584375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 19,
+      "seconds": 1.9,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            61,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.409375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            92,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.603125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 20,
+      "seconds": 2.0,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            64,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.428125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            95,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.621875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 21,
+      "seconds": 2.1,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            67,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.446875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            98,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.640625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 22,
+      "seconds": 2.2,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            70,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.465625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            101,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.659375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 23,
+      "seconds": 2.3,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            73,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.484375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.01874999999999999
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            104,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.678125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "seconds": 2.4,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            76,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.503125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            107,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.696875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 25,
+      "seconds": 2.5,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            79,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.521875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            110,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.715625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 26,
+      "seconds": 2.6,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            82,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.540625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            113,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.734375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 27,
+      "seconds": 2.7,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            85,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.559375,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            116,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.753125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    },
+    {
+      "frame": 28,
+      "seconds": 2.8,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            88,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.578125,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            119,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.771875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018749999999999933
+        }
+      ]
+    },
+    {
+      "frame": 29,
+      "seconds": 2.9,
+      "objects": [
+        {
+          "track_id": 0,
+          "category": "motion_region",
+          "box": [
+            91,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.596875,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        },
+        {
+          "track_id": 1,
+          "category": "motion_region",
+          "box": [
+            122,
+            37,
+            9,
+            37
+          ],
+          "center": [
+            0.790625,
+            0.4625
+          ],
+          "detector_confidence": null,
+          "displacement": 0.018750000000000044
+        }
+      ]
+    }
+  ]
+}

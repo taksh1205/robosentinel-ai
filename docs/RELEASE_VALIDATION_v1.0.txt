@@ -1,0 +1,8 @@
+...........................................                          [100%]
+43 passed, 4 subtests passed in 5.79s
+
+Seven-stage demo completed locally.
+29 Python scripts compiled.
+Chromium content smoke test: 80 rows, 9 priority-2 rows, evidence inspection, 4 policies, zero JavaScript errors.
+Local file URL navigation blocked by environment; HTML content injection used.
+Scoped source-only audit passed.

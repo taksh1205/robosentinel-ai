@@ -1,0 +1,1 @@
+Local verification: 49 pytest tests and 4 subtests passed after floating-point threshold fix. Eight-stage unified demo exit 0. 30 archived Python scripts syntax checked. Scoped source audit passed. DINOv2 adapter missing-directory guard tested; actual weights not available, inference unverified. No real-world accuracy, Gazebo, LoRA, or hosted CI claims.

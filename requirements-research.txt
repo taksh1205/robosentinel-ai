@@ -1,0 +1,10 @@
+# Historical/model-dependent research environment only. NOT required for source-only tests.
+# The exact original lockfile / compatible CUDA stack was not supplied.
+# Pin compatible upstream versions in your authorized research environment before inference.
+torch
+transformers
+peft
+accelerate
+pillow
+pandas
+opencv-python

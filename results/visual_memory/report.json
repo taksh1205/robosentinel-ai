@@ -1,0 +1,111 @@
+{
+  "scope": "Synthetic shape discrimination; not robot anomaly accuracy",
+  "train_images": 160,
+  "test_images": 80,
+  "average_precision": 0.6049119636239021,
+  "roc_auc": 0.659375,
+  "examples": [
+    {
+      "label": 0,
+      "neighbors": [
+        {
+          "id": "train-68",
+          "distance": 0.14296366274356842
+        },
+        {
+          "id": "train-72",
+          "distance": 0.2014932930469513
+        },
+        {
+          "id": "train-2",
+          "distance": 0.20375998318195343
+        }
+      ]
+    },
+    {
+      "label": 1,
+      "neighbors": [
+        {
+          "id": "train-122",
+          "distance": 0.14441238343715668
+        },
+        {
+          "id": "train-8",
+          "distance": 0.2976396381855011
+        },
+        {
+          "id": "train-146",
+          "distance": 0.30594369769096375
+        }
+      ]
+    },
+    {
+      "label": 0,
+      "neighbors": [
+        {
+          "id": "train-54",
+          "distance": 0.03708093240857124
+        },
+        {
+          "id": "train-8",
+          "distance": 0.06176949664950371
+        },
+        {
+          "id": "train-58",
+          "distance": 0.15027117729187012
+        }
+      ]
+    },
+    {
+      "label": 1,
+      "neighbors": [
+        {
+          "id": "train-52",
+          "distance": 0.28461581468582153
+        },
+        {
+          "id": "train-82",
+          "distance": 0.3820754885673523
+        },
+        {
+          "id": "train-34",
+          "distance": 0.5181871652603149
+        }
+      ]
+    },
+    {
+      "label": 0,
+      "neighbors": [
+        {
+          "id": "train-128",
+          "distance": 0.22676080465316772
+        },
+        {
+          "id": "train-104",
+          "distance": 0.2674614489078522
+        },
+        {
+          "id": "train-44",
+          "distance": 0.28465715050697327
+        }
+      ]
+    },
+    {
+      "label": 1,
+      "neighbors": [
+        {
+          "id": "train-52",
+          "distance": 0.24090218544006348
+        },
+        {
+          "id": "train-82",
+          "distance": 0.32066473364830017
+        },
+        {
+          "id": "train-34",
+          "distance": 0.6153882741928101
+        }
+      ]
+    }
+  ]
+}

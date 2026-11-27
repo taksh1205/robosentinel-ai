@@ -1,0 +1,134 @@
+{
+  "task": "ranked annotated object triage, not video anomaly detection",
+  "n_train": 8,
+  "n_test": 8,
+  "n_test_frames": 2,
+  "top_k": 2,
+  "variants": {
+    "no_attention": {
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.6666666666666666,
+      "selected": 4,
+      "hazards_selected": 2,
+      "labeled_hazards": 3,
+      "frames": [
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-0",
+          "selected": [
+            "o00",
+            "o01"
+          ]
+        },
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-1",
+          "selected": [
+            "o04",
+            "o05"
+          ]
+        }
+      ]
+    },
+    "relevance_only": {
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "selected": 4,
+      "hazards_selected": 3,
+      "labeled_hazards": 3,
+      "frames": [
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-0",
+          "selected": [
+            "o00",
+            "o02"
+          ]
+        },
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-1",
+          "selected": [
+            "o04",
+            "o06"
+          ]
+        }
+      ]
+    },
+    "group_only": {
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "selected": 4,
+      "hazards_selected": 3,
+      "labeled_hazards": 3,
+      "frames": [
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-0",
+          "selected": [
+            "o00",
+            "o02"
+          ]
+        },
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-1",
+          "selected": [
+            "o04",
+            "o06"
+          ]
+        }
+      ]
+    },
+    "context_only": {
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.6666666666666666,
+      "selected": 4,
+      "hazards_selected": 2,
+      "labeled_hazards": 3,
+      "frames": [
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-0",
+          "selected": [
+            "o03",
+            "o00"
+          ]
+        },
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-1",
+          "selected": [
+            "o04",
+            "o05"
+          ]
+        }
+      ]
+    },
+    "full_attention": {
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "selected": 4,
+      "hazards_selected": 3,
+      "labeled_hazards": 3,
+      "frames": [
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-0",
+          "selected": [
+            "o00",
+            "o02"
+          ]
+        },
+        {
+          "video_id": "synthetic-test-video",
+          "frame_id": "frame-1",
+          "selected": [
+            "o04",
+            "o06"
+          ]
+        }
+      ]
+    }
+  }
+}

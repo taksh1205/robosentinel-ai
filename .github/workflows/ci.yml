@@ -1,0 +1,22 @@
+name: Source-only research checks
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile public Python code
+        run: python scripts/check_python_syntax.py
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -p "test_attention.py" -v
+      - name: Reproduce synthetic ablation
+        run: |
+          python examples/make_synthetic.py
+          python -m robot_attention.cli --train examples/synthetic_train.json --test examples/synthetic_test.json --output /tmp/attention-demo.json
+      - name: Verify source-only release scope
+        run: python scripts/release_audit.py

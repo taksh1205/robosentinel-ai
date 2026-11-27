@@ -1,0 +1,5 @@
+{
+  "adapter_path": "robot_anomaly_project/outputs/anomaly_run_quick_test",
+  "files": [],
+  "note": "Adapter weights not included in this package. If you have the adapter files locally, list them here with filenames and sha256 sums. To include adapter, compress and add it as adapter_checkpoint.tar.gz in models/."
+}

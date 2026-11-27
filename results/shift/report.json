@@ -1,0 +1,121 @@
+{
+  "scope": "Frozen generated shape stress test; not robot footage. No test-set threshold adjustment.",
+  "alpha": 0.05,
+  "train_count": 320,
+  "reference_count": 80,
+  "calibration_count": 100,
+  "scenarios": {
+    "in_distribution": {
+      "novelty": {
+        "recall": 0.02,
+        "normal_review_rate": 0.0,
+        "average_precision": 0.5460064923681557,
+        "roc_auc": 0.518
+      },
+      "known_class": {
+        "recall": 1.0,
+        "normal_review_rate": 0.01,
+        "average_precision": 1.0,
+        "roc_auc": 0.9999999999999999
+      },
+      "combined": {
+        "recall": 1.0,
+        "normal_review_rate": 0.01,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    },
+    "lighting": {
+      "novelty": {
+        "recall": 0.02,
+        "normal_review_rate": 0.0,
+        "average_precision": 0.5083975001846954,
+        "roc_auc": 0.4588
+      },
+      "known_class": {
+        "recall": 1.0,
+        "normal_review_rate": 1.0,
+        "average_precision": 0.5,
+        "roc_auc": 0.5
+      },
+      "combined": {
+        "recall": 1.0,
+        "normal_review_rate": 1.0,
+        "average_precision": 0.5,
+        "roc_auc": 0.5
+      }
+    },
+    "blur": {
+      "novelty": {
+        "recall": 0.01,
+        "normal_review_rate": 0.01,
+        "average_precision": 0.5028587932247301,
+        "roc_auc": 0.47285
+      },
+      "known_class": {
+        "recall": 1.0,
+        "normal_review_rate": 1.0,
+        "average_precision": 0.5,
+        "roc_auc": 0.5
+      },
+      "combined": {
+        "recall": 1.0,
+        "normal_review_rate": 1.0,
+        "average_precision": 0.5,
+        "roc_auc": 0.5
+      }
+    },
+    "unseen_triangle": {
+      "novelty": {
+        "recall": 0.02,
+        "normal_review_rate": 0.0,
+        "average_precision": 0.5901886583855108,
+        "roc_auc": 0.5910500000000001
+      },
+      "known_class": {
+        "recall": 1.0,
+        "normal_review_rate": 0.02,
+        "average_precision": 0.9803921568627451,
+        "roc_auc": 0.99
+      },
+      "combined": {
+        "recall": 1.0,
+        "normal_review_rate": 0.02,
+        "average_precision": 0.9803921568627451,
+        "roc_auc": 0.9900000000000001
+      }
+    }
+  },
+  "mitigation": {
+    "scope": "Augmented supervised training and pooled normal calibration; different seeds from initial stress test, not a paired comparison. No per-domain or video-wide guarantee.",
+    "training_count": 480,
+    "calibration_count": 300,
+    "channel_alpha": 0.025,
+    "scenarios": {
+      "in_distribution": {
+        "recall": 1.0,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "lighting": {
+        "recall": 1.0,
+        "normal_review_rate": 0.13,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "blur": {
+        "recall": 1.0,
+        "normal_review_rate": 0.01,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      },
+      "unseen_triangle": {
+        "recall": 0.56,
+        "normal_review_rate": 0.0,
+        "average_precision": 1.0,
+        "roc_auc": 1.0
+      }
+    }
+  }
+}

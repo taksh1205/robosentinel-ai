@@ -1,0 +1,26 @@
+name: Neural regression
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy scikit-learn pytest opencv-python-headless
+      - run: python -m pytest -q
+      - run: python scripts/intelligence_demo.py
+      - run: python scripts/visual_memory_demo.py
+      - run: python scripts/video_memory_demo.py
+      - run: python scripts/evidence_demo.py
+      - run: python scripts/simulation_demo.py
+      - run: python scripts/representation_benchmark.py
+      - run: python scripts/recall_benchmark.py
+      - run: python scripts/review_video_demo.py
+      - run: python scripts/shift_benchmark.py
+      - run: python scripts/paired_benchmark.py --bundle /tmp/review.npz --demo-video /tmp/review.avi
+      - run: python scripts/analyze_video.py /tmp/review.avi --bundle /tmp/review.npz --output /tmp/review.json --max-frames 80
+      - run: python scripts/workbench.py
+      - run: python scripts/release_audit.py

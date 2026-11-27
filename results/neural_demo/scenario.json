@@ -1,0 +1,23 @@
+{
+  "kind": "hypothetical_navigation_test",
+  "source": {
+    "video_id": "synthetic-test-video",
+    "frame_id": "frame-1",
+    "object_id": "o04"
+  },
+  "category": "scooter",
+  "geometry_assumption": "fixed illustrative obstacle, not recovered from footage",
+  "robot": [
+    0,
+    0
+  ],
+  "goal": [
+    0,
+    6
+  ],
+  "obstacle": [
+    0,
+    3
+  ],
+  "review_required": true
+}
