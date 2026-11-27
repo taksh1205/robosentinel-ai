@@ -42,3 +42,6 @@ checkpoints/
 
 # One generated, source-audited dashboard screenshot
 !docs/images/workbench.png
+
+# Local experiment reruns (published evidence lives in results/)
+build/

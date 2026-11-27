@@ -4,7 +4,7 @@
 
 **An AI research platform that turns robot video into inspectable evidence for human review — combining learned dynamic attention, neural visual memory, temporal intelligence and calibrated anomaly scores.**
 
-![Release v1.5](https://img.shields.io/badge/release-v1.5-0D9488)
+![Release v1.6](https://img.shields.io/badge/release-v1.6-0D9488)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
@@ -18,7 +18,7 @@
 
 </div>
 
-[Research origin](#research-origin) · [Results](#results-v15) · [Architecture](#architecture) · [Quick start](#quick-start) · [Evaluation](#experimental-evidence) · [Code map](#repository-map)
+**[Live workbench](https://taksh1205.github.io/robosentinel-ai/)** · [Research origin](#research-origin) · [Results](#results-v16) · [Architecture](#architecture) · [Quick start](#quick-start) · [Evaluation](#experimental-evidence) · [Code map](#repository-map)
 
 ## Why RoboSentinel?
 
@@ -28,12 +28,12 @@ A robot perception pipeline needs more than a binary anomaly label: reviewers ne
 
 This repository preserves the original undergraduate research implementation inspired by Dr. Victor Benjamin's *LLM-Enhanced Dynamic Attention Mechanism for Robot Video Anomaly Detection*, including spatial/contextual attention experiments and historical YOLO/LLaVA-OneVision research scripts. RoboSentinel is the subsequent portfolio engineering extension, not an independent replication of the full research manuscript. See [research provenance](docs/RESEARCH_PROVENANCE.md) for the boundaries between historical research, implemented code and newly measured experiments.
 
-## Results (v1.5)
+## Results (v1.6)
 
 | Experiment | Measured result | Evidence |
 |---|---|---|
-| Local regression suite | **70 tests + 4 subtests passed** | [Release validation](docs/RELEASE_VALIDATION_v1.5.txt) |
-| End-to-end demonstration | **12/12 stages**, ~82 s total stage time in the recorded CPU run | [Release validation](docs/RELEASE_VALIDATION_v1.5.txt) |
+| Local regression suite | **70 tests + 4 subtests passed** | [Release validation](docs/RELEASE_VALIDATION_v1.6.txt) |
+| End-to-end demonstration | **12/12 stages** in one uninterrupted CPU run (about 1 minute), locally and in CI | [Release validation](docs/RELEASE_VALIDATION_v1.6.txt) |
 | Saved-model video inference | **40/40 represented anomalies reviewed; 2/40 normal frames reviewed** | [Paired benchmark](results/paired/report.json) |
 | Paired lighting stress test | Normal-image review **13% → 12%**, both recall 100% | [Paired benchmark](results/paired/report.json) |
 | Paired blur stress test | Normal-image review **0% → 6%**, both recall 100% | [Paired benchmark](results/paired/report.json) |
@@ -88,11 +88,18 @@ python scripts/analyze_video.py /tmp/review.avi --bundle /tmp/review.npz \
 
 The CLI outputs frame IDs, timestamps, motion tracks, neural novelty scores, supervised logits, calibrated p-values, reference matches and grouped review events. A demonstration bundle trained on synthetic shapes is not appropriate for real robot footage.
 
-Generate the research reports and open the standalone [`results/workbench.html`](results/workbench.html) locally in a browser (download the HTML if browsing GitHub):
+Browse the published workbench [online](https://taksh1205.github.io/robosentinel-ai/), or regenerate every report locally:
 
 ```bash
-python scripts/run_demo.py
+python scripts/run_demo.py            # writes build/results/ and records the environment
+python scripts/run_demo.py --publish  # deliberately refresh the published results/
 ```
+
+Reruns go to `build/results/` (git-ignored), so they never overwrite the published evidence;
+open `build/results/workbench.html` in a browser. Some of these small synthetic experiments
+vary with the CPU numeric library (for example AVX2 vs AVX-512 kernels), so compare a rerun
+only against reports from the same environment. The paired benchmark in the results table
+reproduced identically across machines. See [reproducibility](docs/REPRODUCIBILITY.md).
 
 Run individual stages with `--stage paired_benchmark` or another named stage (see `--help`). The workbench includes filterable frame evidence, novelty timelines, paired robustness results and a simplified reinforcement learning policy comparison. It does not upload or analyze new videos directly; use the CLI for that.
 
@@ -156,7 +163,7 @@ The simulation is discrete, hypothetical and not connected to a physical robot o
 | `tests/` | Regression and input validation tests |
 | `results/` | Generated evidence and historical research summary artifacts |
 | `docs/` | Research provenance, model card, limitations and verification |
-| `.github/workflows/` | Configured CI; hosted execution not verified |
+| `.github/workflows/` | Lint, source audit, neural regression and workbench publishing on GitHub Actions |
 
 ## Model and data policy
 
@@ -167,7 +174,7 @@ Optional local pretrained DINOv2 support is documented in the [development histo
 ## Documentation and attribution
 
 - [Model card](docs/MODEL_CARD_v1.5.md) — intended use, evaluation, privacy and failure modes.
-- [Release validation](docs/RELEASE_VALIDATION_v1.5.txt) — executed checks and remaining blockers.
+- [Release validation](docs/RELEASE_VALIDATION_v1.6.txt) — executed checks and remaining blockers.
 - [Research provenance](docs/RESEARCH_PROVENANCE.md) — original research and follow-on engineering distinction.
 - [Development history](docs/DEVELOPMENT_HISTORY.md) — original attention methodology, earlier experiments and stage commands.
 - [Source and data policy](docs/SOURCE_AND_DATA_POLICY.md) — publication constraints.

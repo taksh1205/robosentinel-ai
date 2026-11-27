@@ -6,10 +6,12 @@ frequency and context frequency signals. This demonstrator uses normalized,
 smoothed prevalence ratios for category and context instead of copying the
 paper's unnormalized count formulas; it is NOT a reproduction of its results.
 """
+
 from __future__ import annotations
-from dataclasses import dataclass
-from collections import Counter
+
 import math
+from collections import Counter
+from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
@@ -36,6 +38,7 @@ class Observation:
 @dataclass(frozen=True)
 class ReferenceCounts:
     """Learn from TRAINING observations only; no test labels in the priors."""
+
     total: int
     anomaly_total: int
     categories: dict[str, int]
@@ -44,7 +47,7 @@ class ReferenceCounts:
     category_contexts: dict[tuple[str, str], int]
 
     @classmethod
-    def fit(cls, training: list[Observation]) -> "ReferenceCounts":
+    def fit(cls, training: list[Observation]) -> ReferenceCounts:
         if not training:
             raise ValueError("training observations required")
         return cls(
@@ -57,9 +60,15 @@ class ReferenceCounts:
         )
 
 
-def score_observation(obs: Observation, priors: ReferenceCounts, *,
-                      relevance: bool = True, group: bool = True,
-                      context: bool = True, alpha: float = 1.0) -> dict[str, float]:
+def score_observation(
+    obs: Observation,
+    priors: ReferenceCounts,
+    *,
+    relevance: bool = True,
+    group: bool = True,
+    context: bool = True,
+    alpha: float = 1.0,
+) -> dict[str, float]:
     """Return interpretable attention signals with optional ablations.
 
     Relevance uses normalized IMAGE center distance, **not** metric distance,
@@ -71,24 +80,26 @@ def score_observation(obs: Observation, priors: ReferenceCounts, *,
         raise ValueError("alpha must be positive and finite")
     if priors.total <= 0:
         raise ValueError("empty reference counts")
-    distance = math.hypot(obs.x-obs.robot_x, obs.y-obs.robot_y)
-    rel = 1.0/(1.0 + distance)
+    distance = math.hypot(obs.x - obs.robot_x, obs.y - obs.robot_y)
+    rel = 1.0 / (1.0 + distance)
     vocab = max(1, len(priors.categories) + 1)
     cat = priors.categories.get(obs.category, 0)
     hazardous = priors.anomaly_categories.get(obs.category, 0)
-    p_cat_anom = (hazardous + alpha) / (priors.anomaly_total + alpha*vocab)
-    p_cat_global = (cat + alpha) / (priors.total + alpha*vocab)
+    p_cat_anom = (hazardous + alpha) / (priors.anomaly_total + alpha * vocab)
+    p_cat_global = (cat + alpha) / (priors.total + alpha * vocab)
     group_lift = p_cat_anom / p_cat_global
     ctx_count = priors.contexts.get(obs.context, 0)
     joint = priors.category_contexts.get((obs.category, obs.context), 0)
     # P(context | category) / P(context) using explicit smoothing.
-    ctx_vocab = max(1, len(priors.contexts)+1)
-    p_ctx_given_cat = (joint+alpha)/(cat+alpha*ctx_vocab)
-    p_ctx_global = (ctx_count+alpha)/(priors.total+alpha*ctx_vocab)
-    ctx_lift = p_ctx_given_cat/p_ctx_global
-    result = (rel if relevance else 1.0) * (
-        group_lift if group else 1.0
-    ) * (ctx_lift if context else 1.0)
+    ctx_vocab = max(1, len(priors.contexts) + 1)
+    p_ctx_given_cat = (joint + alpha) / (cat + alpha * ctx_vocab)
+    p_ctx_global = (ctx_count + alpha) / (priors.total + alpha * ctx_vocab)
+    ctx_lift = p_ctx_given_cat / p_ctx_global
+    result = (
+        (rel if relevance else 1.0)
+        * (group_lift if group else 1.0)
+        * (ctx_lift if context else 1.0)
+    )
     return {
         "image_center_distance": distance,
         "relevance": rel,
@@ -98,9 +109,10 @@ def score_observation(obs: Observation, priors: ReferenceCounts, *,
     }
 
 
-def select_objects(observations: list[Observation], priors: ReferenceCounts,
-                   *, top_k: int = 2, **flags) -> list[tuple[Observation, dict]]:
+def select_objects(
+    observations: list[Observation], priors: ReferenceCounts, *, top_k: int = 2, **flags
+) -> list[tuple[Observation, dict]]:
     if top_k < 1:
         raise ValueError("top_k must be >= 1")
-    ranked = [(o,score_observation(o,priors,**flags)) for o in observations]
-    return sorted(ranked,key=lambda z:(-z[1]["attention_score"],z[0].object_id))[:top_k]
+    ranked = [(o, score_observation(o, priors, **flags)) for o in observations]
+    return sorted(ranked, key=lambda z: (-z[1]["attention_score"], z[0].object_id))[:top_k]

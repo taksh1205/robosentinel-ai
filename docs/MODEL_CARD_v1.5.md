@@ -13,7 +13,7 @@ A 32-dimensional normalized CNN encoder with nearest-normal reference retrieval 
 The NPZ archive uses numeric arrays without pickle, validates parameter keys, shapes, dtypes and finite values, and bounds archive size. It is not an authenticated artifact or hardened untrusted-file sandbox. Use trusted local bundles only. Reference and calibration images are retained in the archive, so it can contain sensitive information. Do not commit it. The public source audit rejects NPZ files. Video reports may contain sensitive observations and must be reviewed before sharing.
 
 ## Reproducibility and limitations
-The CLI runs on CPU without downloading models. Hardware-dependent runtime varies. The pretrained DINOv2 adapter and historical LLaVA/PEFT scripts are not verified with actual model weights; real robot footage and Gazebo remain unavailable. Hosted CI has not been executed. No model license or institutional release authorization is implied by the source audit.
+The CLI runs on CPU without downloading models. Hardware-dependent runtime varies. The pretrained DINOv2 adapter and historical LLaVA/PEFT scripts are not verified with actual model weights; real robot footage and Gazebo remain unavailable. Both GitHub Actions workflows (source checks and neural regression) run on every push and pass. No model license or institutional release authorization is implied by the source audit.
 
 ## Local-data training
 

@@ -4,12 +4,18 @@ on:
   pull_request:
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    # Pinned so toolchain support does not change underneath the project.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Lint and formatting
+        run: |
+          pip install ruff==0.14.6
+          ruff check .
+          ruff format --check .
       - name: Compile public Python code
         run: python scripts/check_python_syntax.py
       - name: Run offline tests
@@ -20,3 +26,5 @@ jobs:
           python -m robot_attention.cli --train examples/synthetic_train.json --test examples/synthetic_test.json --output /tmp/attention-demo.json
       - name: Verify source-only release scope
         run: python scripts/release_audit.py
+      - name: Verify source manifest hashes
+        run: python scripts/source_manifest.py --check

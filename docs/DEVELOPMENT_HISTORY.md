@@ -79,7 +79,7 @@ For existing YOLO `.txt` detections, `robot_attention.yolo_bridge` validates lin
 
 ## Findings from the original model experiments
 
-The supplied research documentation records an early **five-frame smoke test** followed by a **targeted ten-frame** semantic-classification set. The best recorded semantic accuracy was **2/10 (20%)**. Raw log-probability alias scoring favored short phrases and collapsed toward `car_collision`; length normalization reduced token-count bias but did not resolve semantic-label collapse. See [original results](docs/original/RESULTS_SUMMARY.md) and [limitations](docs/original/LIMITATIONS_AND_NEXT_STEPS.md).
+The supplied research documentation records an early **five-frame smoke test** followed by a **targeted ten-frame** semantic-classification set. The best recorded semantic accuracy was **2/10 (20%)**. Raw log-probability alias scoring favored short phrases and collapsed toward `car_collision`; length normalization reduced token-count bias but did not resolve semantic-label collapse. See [original results](original/RESULTS_SUMMARY.md) and [limitations](original/LIMITATIONS_AND_NEXT_STEPS.md).
 
 **Do not confuse** semantic-label accuracy, binary anomaly recall, object-triage precision@k, and findings from Dr. Benjamin's original proposal. The paper reports separate study-level outcomes (including an attention ablation F1 of 0.85), which **cannot be attributed to this student's runnable source** without reproducing its datasets, training protocol and evaluation. The 5,000+ frame and ~85% figures used in historical résumé descriptions are **not independently verified by the included source-only archive**.
 
@@ -99,7 +99,7 @@ results/                     Historic aggregate experiment summary only
 
 ## Real model reproducibility
 
-Original inference entrypoint: [`scripts/semantic_detector_clean.py`](scripts/semantic_detector_clean.py). The archival scripts require **compatible dependencies, a permitted frame corpus and the corresponding LLaVA-OneVision base and PEFT adapter weights**. These are deliberately not included. Review [original model notes](docs/original/FETCH_MODELS.md) and [reproduction guide](docs/REPRODUCIBILITY.md) before attempting any model evaluation.
+Original inference entrypoint: [`scripts/semantic_detector_clean.py`](../scripts/semantic_detector_clean.py). The archival scripts require **compatible dependencies, a permitted frame corpus and the corresponding LLaVA-OneVision base and PEFT adapter weights**. These are deliberately not included. Review [original model notes](original/FETCH_MODELS.md) and [reproduction guide](REPRODUCIBILITY.md) before attempting any model evaluation.
 
 The original scripts are preserved for audit; they should not be characterized as an install-and-run full project. They may depend on particular Hugging Face APIs/hardware and must be configured and tested in an authorized research environment. Original model inference, full-dataset evaluation, Gazebo generation and RL training were **not performed** for this public release.
 
@@ -107,13 +107,13 @@ The original scripts are preserved for audit; they should not be characterized a
 
 This repository deliberately excludes raw robot footage, extracted frames, annotated labels, model binaries, adapter weights, private research records, and project-proposal manuscript text. Any external dataset or research model must be separately licensed and authorized. The project is for **research assistance and interpretability**, not safety certification or robot control.
 
-For technical scope, see [research-to-code mapping](docs/RESEARCH_PROVENANCE.md), [evaluation protocol](docs/EVALUATION_PROTOCOL.md), [verified checks](docs/VERIFICATION.md), and [known limitations](docs/LIMITATIONS.md).
+For technical scope, see [research-to-code mapping](RESEARCH_PROVENANCE.md), [evaluation protocol](EVALUATION_PROTOCOL.md), [verified checks](VERIFICATION.md), and [known limitations](LIMITATIONS.md).
 
 **Author:** Taksh Pathak · Undergraduate Research Assistant, Arizona State University. Original research direction: Dr. Victor Benjamin. This is a portfolio presentation of the student's research contributions and follow-on source-only engineering work.
 
 ## RoboSentinel AI — experimental neural extension
 
-The independent extension adds trainable PyTorch attention fusion, a causal track-distance feature, ensemble disagreement, review prioritization and hypothetical SDF export. See [extension documentation](docs/NEURAL_EXTENSION.md) for commands, evidence and limitations. Run `python scripts/neural_demo.py` after installing `requirements-neural.txt`; the optional Streamlit workbench reads its generated report. This is a synthetic research prototype, not a validated autonomous safety system.
+The independent extension adds trainable PyTorch attention fusion, a causal track-distance feature, ensemble disagreement, review prioritization and hypothetical SDF export. See [extension documentation](NEURAL_EXTENSION.md) for commands, evidence and limitations. Run `python scripts/neural_demo.py` after installing `requirements-neural.txt`; the optional Streamlit workbench reads its generated report. This is a synthetic research prototype, not a validated autonomous safety system.
 
 ## v0.5 — video-disjoint intelligence experiment
 
@@ -158,7 +158,7 @@ python scripts/run_demo.py
 python -m pytest -q
 ```
 
-Open `results/workbench.html` in a browser. It is self-contained and requires no server, API key or external JavaScript. Explore the neural novelty timeline, filter review priority, inspect frame/track evidence and compare hypothetical navigation policies. The seven-stage demo regenerates all extension experiment reports. The older optional Streamlit dashboard is retained but not required.
+Open the published `results/workbench.html` (or your rerun's `build/results/workbench.html`) in a browser. It is self-contained and requires no server, API key or external JavaScript. Explore the neural novelty timeline, filter review priority, inspect frame/track evidence and compare hypothetical navigation policies. The seven-stage demo regenerates all extension experiment reports. The older optional Streamlit dashboard is retained but not required.
 
 The new tabular Q-learning experiment uses 1,000 training episodes and 200 disjoint test seeds, 20 steps per episode. Test collision rates: stay 42.925%, random 42.425%, greedy immediate obstacle avoidance 8.05%, Q-learning 6.45%. The simulator exposes the next obstacle row and uses discrete lanes; it is not learned from video, is not a DQN or Gazebo experiment, and does not establish physical safety. The comparison is intentionally limited to this toy environment.
 
@@ -210,6 +210,6 @@ All ten demo stages were verified across separate invocations. `python scripts/r
 Run `python scripts/shift_benchmark.py` followed by `python scripts/workbench.py`.
 The frozen stress test compares novelty, known-class and combined review on four generated scenarios. The mitigation is a separate supervised experiment with augmented training and pooled normal calibration; it is not yet the default video model. Different seeds are used for the mitigation test, so the comparison is descriptive, not paired. The original classifier flagged 100% of normal lighting-shift and blurred images; the augmented classifier flagged 13% and 1%, respectively, while retaining 100% recall on those generated classes. Unseen triangle recall was only 56%. A pooled calibration budget does not guarantee per-domain or video-level false-positive control. No real-world safety claim is made.
 
-The workbench displays the dual-channel video report, filterable frame evidence and distribution-shift results. Open `results/workbench.html` locally. The full runner now includes the shift benchmark; its complete uninterrupted execution has not been verified in this release. Individual stages can be selected with `--stage`.
+The workbench displays the dual-channel video report, filterable frame evidence and distribution-shift results. Open `results/workbench.html` locally. The full runner includes the shift benchmark, and all twelve stages complete in one uninterrupted run (v1.6, locally and in CI). Individual stages can be selected with `--stage`.
 
 Verification: 62 tests and four subtests, 34 script compilations, source-only audit, new benchmark and Chromium interaction checks passed. Existing v1.3 results are preserved, not represented as newly rerun. Transformers/PEFT and local pretrained weights are unavailable; DINOv2, VLM, LoRA, Gazebo and authorized robot-footage evaluation remain unverified. No GitHub publication is claimed.

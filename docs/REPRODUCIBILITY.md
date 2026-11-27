@@ -12,7 +12,19 @@ python examples/make_synthetic.py
 python -m robot_attention.cli --train examples/synthetic_train.json --test examples/synthetic_test.json --top-k 2 --output examples/synthetic_ablation.json
 ```
 
-CI performs those commands on every push and pull request. A CI configuration file is not evidence of GitHub-hosted execution until an actual run completes.
+CI performs those commands on every push and pull request, and both workflows pass on GitHub Actions.
+
+## Reruns and environment sensitivity
+
+`python scripts/run_demo.py` writes every report to `build/results/` (git-ignored) and records
+the environment in `build/results/ENVIRONMENT.json`, so a rerun never rewrites the published
+evidence. `python scripts/run_demo.py --publish` refreshes `results/` deliberately.
+
+These experiments are small and synthetic, so some metrics depend on the CPU numeric library.
+The same code and seeds are deterministic on one machine, but can differ across machines: for
+example, a review-video average precision of 0.855 on one host and 0.720 on an AVX-512 host.
+The paired robustness benchmark quoted in the README reproduced identically on both. Compare
+reruns only against a report produced in the same environment, recorded in `ENVIRONMENT.json`.
 
 ## Model-dependent historical research (not executed in public validation)
 

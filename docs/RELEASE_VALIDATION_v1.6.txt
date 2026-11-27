@@ -1,0 +1,35 @@
+RoboSentinel AI v1.6 — release validation (engineering maintenance; no model or method changes)
+
+Environment: Python 3.13.18; PyTorch 2.15.0+cpu (AVX512 kernels); NumPy 2.3.5;
+scikit-learn 1.9.1; OpenCV 5.1.0; Linux x86_64. GitHub Actions: ubuntu-24.04, Python 3.11.
+
+Code quality
+  ruff check and ruff format --check pass on all maintained code (63 files).
+  Archival research scripts (LLaVA/YOLO helpers listed in ruff.toml) are byte-for-byte unchanged.
+
+Behaviour preserved
+  70 pytest tests and four subtests passed; 37 script syntax checks passed.
+  Every report from the formatted code matched the pre-formatting code on the same machine
+  (all numeric fields identical, timing fields excluded).
+
+Full uninterrupted demo: exit 0, 12/12 stages, 57.6 s total stage time:
+  neural_demo 2.24s · intelligence_demo 2.72s · visual_memory_demo 3.65s · video_memory_demo 3.82s
+  evidence_demo 0.05s · simulation_demo 0.38s · representation_benchmark 3.92s
+  recall_benchmark 12.37s · review_video_demo 12.74s · shift_benchmark 7.54s
+  paired_benchmark 8.13s · workbench 0.05s
+  Reports written to build/results/; published results/ unchanged (0 files modified).
+
+Independent saved-model CLI: 80 frames, 38 review events (matches v1.5).
+Source-only audit passed. Source manifest regenerated and verified (scripts/source_manifest.py --check).
+All relative Markdown links resolve (10 broken links in DEVELOPMENT_HISTORY.md fixed).
+
+Cross-environment reproducibility (measured, not assumed)
+  The published v1.5 reports were produced with PyTorch 2.10. Rerunning them here (PyTorch 2.15,
+  AVX512) gives identical paired-benchmark results (the figures quoted in the README), but other
+  synthetic experiments differ, e.g. review-video average precision 0.855 published vs 0.720 here.
+  Both the original and the formatted code produce the same numbers on this machine, so the
+  difference is environmental, not a code change. Runs now record ENVIRONMENT.json.
+
+Remaining limitations (unchanged from v1.5): unseen-triangle recall 0% at the fixed threshold;
+no real robot data, pretrained DINOv2/VLM execution, PEFT fine-tuning or Gazebo verification.
+GitHub Pages publication requires enabling Pages (Source: GitHub Actions) in repository settings.

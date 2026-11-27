@@ -2,7 +2,7 @@ name: Neural regression
 on: [push, pull_request]
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -11,16 +11,16 @@ jobs:
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install numpy scikit-learn pytest opencv-python-headless
       - run: python -m pytest -q
-      - run: python scripts/intelligence_demo.py
-      - run: python scripts/visual_memory_demo.py
-      - run: python scripts/video_memory_demo.py
-      - run: python scripts/evidence_demo.py
-      - run: python scripts/simulation_demo.py
-      - run: python scripts/representation_benchmark.py
-      - run: python scripts/recall_benchmark.py
-      - run: python scripts/review_video_demo.py
-      - run: python scripts/shift_benchmark.py
-      - run: python scripts/paired_benchmark.py --bundle /tmp/review.npz --demo-video /tmp/review.avi
-      - run: python scripts/analyze_video.py /tmp/review.avi --bundle /tmp/review.npz --output /tmp/review.json --max-frames 80
-      - run: python scripts/workbench.py
+      # Every stage writes to build/results and records the CI environment
+      # (package versions, CPU kernel family) next to its reports.
+      - run: python scripts/run_demo.py
+      - name: Saved-model video inference in a separate process
+        run: |
+          python scripts/paired_benchmark.py --bundle /tmp/review.npz --demo-video /tmp/review.avi
+          python scripts/analyze_video.py /tmp/review.avi --bundle /tmp/review.npz --output /tmp/review.json --max-frames 80
       - run: python scripts/release_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ci-experiment-reports
+          path: build/results

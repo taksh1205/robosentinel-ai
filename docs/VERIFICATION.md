@@ -12,7 +12,7 @@
 | Data split integrity | PASS | Same-video train/test overlap deliberately rejected in unit test |
 | Synthetic attention ablation | PASS | Five named variants ran from synthetic JSON fixture; results cannot be generalized |
 | Scoped public-asset scan | PASS | No prohibited research media or model-weight extensions in release tree |
-| GitHub-hosted CI | NOT RUN | Workflow included; it has not run in GitHub Actions |
+| GitHub-hosted CI | PASS | Source-only checks and neural regression both pass on GitHub Actions (ubuntu-24.04) |
 | Original LLaVA-OneVision and PEFT model inference | BLOCKED | Required base model, adapter, GPU environment and licensed footage absent |
 | Original YOLO detector inference | BLOCKED | Original model weights and footage absent |
 | Real-world accuracy validation | BLOCKED | Required independent reviewed labels and representative test corpus absent |

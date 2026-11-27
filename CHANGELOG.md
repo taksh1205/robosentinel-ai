@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.6 — Engineering maintenance
+
+- Format and lint all maintained code with ruff (enforced in CI). Archival LLaVA/YOLO research scripts are excluded and byte-for-byte unchanged.
+- Reruns write to `build/results/` (git-ignored) and record `ENVIRONMENT.json`; `run_demo.py --publish` refreshes the published `results/` deliberately.
+- Document measured cross-environment variation: the paired benchmark reproduces identically, while some small synthetic experiments differ by CPU kernel family and PyTorch version.
+- Pin CI to ubuntu-24.04; add lint/format and source-manifest checks; neural CI uploads its reports and environment.
+- Add a GitHub Pages workflow that publishes the interactive workbench.
+- Add `scripts/source_manifest.py` to regenerate and verify `SOURCE_MANIFEST.json`.
+- Move superseded validation records to `docs/history/`; fix ten broken relative links in the development history.
+- Correct stale statements that hosted CI had not run; both workflows pass on GitHub Actions.
+
 ## v1.5 — Reusable offline inference
 
 - Add pickle-free versioned model bundles, shape/dtype checks and archive size bounds.
